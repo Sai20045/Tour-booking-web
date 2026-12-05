@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@theme {
+  /* Typography */
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Playfair Display", ui-serif, Georgia, serif;
+
+  /* Soft beige backgrounds */
+  --color-sand-50: #fdfbf7;
+  --color-sand-100: #f7f2e9;
+  --color-sand-200: #ede4d3;
+  --color-sand-300: #dccdb2;
+
+  /* Nature-inspired green accent */
+  --color-forest-50: #eef6f1;
+  --color-forest-100: #d5eadc;
+  --color-forest-200: #acd4ba;
+  --color-forest-500: #2f7d5b;
+  --color-forest-600: #256a4c;
+  --color-forest-700: #1d533c;
+  --color-forest-900: #12321f;
+
+  /* Text */
+  --color-ink: #1f2a24;
+  --color-muted: #6b7570;
+
+  /* Subtle card shadow */
+  --shadow-soft: 0 4px 24px -6px rgb(31 42 36 / 0.08);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-white font-sans text-ink antialiased;
+  }
+  h1, h2, h3 {
+    @apply font-display;
+  }
+}
