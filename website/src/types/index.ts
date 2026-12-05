@@ -59,6 +59,27 @@ export interface TourPackage {
   isFeatured: boolean
 }
 
+// ---------- Tour details (shown on /tours/:slug) ----------
+
+export interface ItineraryDay {
+  day: number
+  title: string
+  description: string
+  meals?: string[] // e.g. ['Breakfast', 'Dinner']
+  stay?: string // where you sleep that night
+}
+
+export interface TourDetails {
+  overview: string
+  startCity: string
+  endCity: string
+  bestTime: string
+  gallery: string[] // image URLs, first one is the main photo
+  itinerary: ItineraryDay[]
+  inclusions: string[]
+  exclusions: string[]
+}
+
 // ---------- Homepage content (used in later steps) ----------
 
 export interface Testimonial {

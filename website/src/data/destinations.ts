@@ -131,3 +131,7 @@ export const destinations: Destination[] = [
     imageUrl: unsplash('1590766940554-634a7ed41450'),
   },
 ]
+
+export function getDestinationById(id: string): Destination | undefined {
+  return destinations.find((destination) => destination.id === id)
+}

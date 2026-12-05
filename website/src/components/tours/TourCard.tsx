@@ -9,9 +9,11 @@ import Rating from '../ui/Rating'
 
 interface TourCardProps {
   tour: TourPackage
+  // Optional query string to carry trip details (dates/guests) to the details page.
+  linkSearch?: string
 }
 
-export default function TourCard({ tour }: TourCardProps) {
+export default function TourCard({ tour, linkSearch }: TourCardProps) {
   const discount = discountPercent(tour.price, tour.originalPrice)
 
   return (
@@ -41,7 +43,7 @@ export default function TourCard({ tour }: TourCardProps) {
 
         <h3 className="mt-2 font-display text-xl leading-snug font-semibold text-ink">
           <Link
-            to={`/tours/${tour.slug}`}
+            to={{ pathname: `/tours/${tour.slug}`, search: linkSearch }}
             className="after:absolute after:inset-0 focus-visible:outline-none after:focus-visible:rounded-2xl after:focus-visible:outline-2 after:focus-visible:outline-forest-600"
           >
             {tour.title}

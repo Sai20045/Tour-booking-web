@@ -1,9 +1,10 @@
 import { useId, useState, type ReactNode } from 'react'
 import { useNavigate } from 'react-router-dom'
-import { CalendarDays, MapPin, Minus, Plus, Search, Users } from 'lucide-react'
+import { CalendarDays, MapPin, Search, Users } from 'lucide-react'
 import { destinations } from '../../data/destinations'
 import { getTodayInputValue } from '../../utils/date'
 import Button from '../ui/Button'
+import Stepper from '../ui/Stepper'
 
 // Tour search form: destination, departure/return dates and number of travellers.
 // On submit it navigates to /tours with the search in the URL, e.g.
@@ -110,28 +111,17 @@ export default function TourSearchForm() {
 
           {/* Travellers — a +/- stepper is quicker than typing on mobile */}
           <SearchField label="Travellers" labelId={`${id}-travellers`} icon={<Users />}>
-            <div
-              role="group"
-              aria-labelledby={`${id}-travellers`}
-              className="mt-1 flex items-center justify-between gap-3"
-            >
-              <StepperButton
-                label="Remove a traveller"
-                disabled={travellers <= MIN_TRAVELLERS}
-                onClick={() => setTravellers((count) => Math.max(MIN_TRAVELLERS, count - 1))}
-              >
-                <Minus className="size-4" />
-              </StepperButton>
-              <output aria-live="polite" className="text-base font-medium text-ink">
-                {travellers} {travellers === 1 ? 'Guest' : 'Guests'}
-              </output>
-              <StepperButton
-                label="Add a traveller"
-                disabled={travellers >= MAX_TRAVELLERS}
-                onClick={() => setTravellers((count) => Math.min(MAX_TRAVELLERS, count + 1))}
-              >
-                <Plus className="size-4" />
-              </StepperButton>
+            <div className="mt-1">
+              <Stepper
+                value={travellers}
+                min={MIN_TRAVELLERS}
+                max={MAX_TRAVELLERS}
+                onChange={setTravellers}
+                labelledBy={`${id}-travellers`}
+                formatValue={(count) => `${count} ${count === 1 ? 'Guest' : 'Guests'}`}
+                decrementLabel="Remove a traveller"
+                incrementLabel="Add a traveller"
+              />
             </div>
           </SearchField>
         </div>
@@ -180,26 +170,5 @@ function SearchField({ label, icon, children, htmlFor, labelId }: SearchFieldPro
       )}
       {children}
     </div>
-  )
-}
-
-interface StepperButtonProps {
-  label: string
-  disabled: boolean
-  onClick: () => void
-  children: ReactNode
-}
-
-function StepperButton({ label, disabled, onClick, children }: StepperButtonProps) {
-  return (
-    <button
-      type="button"
-      aria-label={label}
-      disabled={disabled}
-      onClick={onClick}
-      className="flex size-8 items-center justify-center rounded-full border border-sand-300 text-ink transition-colors hover:border-forest-600 hover:text-forest-700 disabled:cursor-not-allowed disabled:opacity-40"
-    >
-      {children}
-    </button>
   )
 }

@@ -4,6 +4,7 @@ import ComingSoon from './components/ui/ComingSoon'
 import HomePage from './pages/HomePage'
 import DestinationsPage from './pages/DestinationsPage'
 import ToursPage from './pages/ToursPage'
+import TourDetailsPage from './pages/TourDetailsPage'
 import AboutPage from './pages/AboutPage'
 import NotFoundPage from './pages/NotFoundPage'
 
@@ -19,7 +20,8 @@ export const router = createBrowserRouter([
       { index: true, element: <HomePage /> },
       { path: 'destinations', element: <DestinationsPage /> },
       { path: 'tours', element: <ToursPage /> },
-      { path: 'tours/:slug', element: <ComingSoon title="Tour Details" /> },
+      { path: 'tours/:slug', element: <TourDetailsPage /> },
+      { path: 'checkout', element: <ComingSoon title="Checkout" /> },
       { path: 'about', element: <AboutPage /> },
       { path: 'contact', element: <ComingSoon title="Contact Us" /> },
       { path: 'login', element: <ComingSoon title="Login" /> },

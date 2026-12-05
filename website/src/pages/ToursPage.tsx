@@ -39,6 +39,12 @@ export default function ToursPage() {
   const endDate = searchParams.get('endDate')
   const hasTripDetails = Boolean(startDate || endDate || filters.travellers)
 
+  // Carry the trip details into each tour's link so its booking box is pre-filled.
+  const tripSearch = new URLSearchParams()
+  if (startDate) tripSearch.set('startDate', startDate)
+  if (filters.travellers) tripSearch.set('travellers', String(filters.travellers))
+  const tourLinkSearch = tripSearch.size > 0 ? `?${tripSearch.toString()}` : undefined
+
   const updateParam = (key: FilterKey | 'sort', value: string | null) => {
     setSearchParams(
       (previous) => {
@@ -181,7 +187,7 @@ export default function ToursPage() {
               {results.length > 0 ? (
                 <div className="mt-6 grid gap-6 sm:grid-cols-2 xl:grid-cols-3">
                   {results.map((tour) => (
-                    <TourCard key={tour.id} tour={tour} />
+                    <TourCard key={tour.id} tour={tour} linkSearch={tourLinkSearch} />
                   ))}
                 </div>
               ) : (

@@ -1,5 +1,5 @@
 import type { TourPackage } from '../types'
-import { unsplash } from './destinations'
+import { getDestinationById, unsplash } from './destinations'
 
 // Dummy tour packages for Phase 2 UI development.
 // Prices are per person in INR. In Phase 6 this comes from GET /api/v1/tours.
@@ -290,4 +290,22 @@ export function getFeaturedTours(): TourPackage[] {
 
 export function countToursByDestination(destinationId: string): number {
   return tours.filter((tour) => tour.destinationId === destinationId).length
+}
+
+export function getTourBySlug(slug: string): TourPackage | undefined {
+  return tours.find((tour) => tour.slug === slug)
+}
+
+// "Similar" = same trip type scores 2, same region scores 1; best rated wins ties.
+export function getSimilarTours(tour: TourPackage, limit = 3): TourPackage[] {
+  const region = getDestinationById(tour.destinationId)?.region
+
+  const score = (candidate: TourPackage) =>
+    (candidate.category === tour.category ? 2 : 0) +
+    (getDestinationById(candidate.destinationId)?.region === region ? 1 : 0)
+
+  return tours
+    .filter((candidate) => candidate.id !== tour.id)
+    .sort((a, b) => score(b) - score(a) || b.rating - a.rating)
+    .slice(0, limit)
 }
