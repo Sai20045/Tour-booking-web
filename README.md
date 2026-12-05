@@ -1,6 +1,6 @@
 # Tour Booking Application
 
-A full-stack tour booking platform with a customer website, an admin dashboard and a REST API.
+A full-stack tour booking platform for **holidays across India**, with a customer website, an admin dashboard and a REST API. Prices are in Indian Rupees (₹, INR).
 
 ## Tech Stack
 

@@ -17,7 +17,7 @@ export default function Footer() {
         <div className="lg:col-span-2">
           <Logo variant="light" />
           <p className="mt-4 max-w-sm text-sm leading-relaxed text-sand-300">
-            Thoughtfully curated journeys to the world&apos;s most beautiful places. Travel
+            Curated holidays across India — from Himalayan passes to Kerala backwaters. Travel
             slower, see more, and leave only footprints.
           </p>
           <ul className="mt-6 space-y-3 text-sm">
@@ -27,7 +27,7 @@ export default function Footer() {
             </li>
             <li className="flex items-center gap-3">
               <Phone className="size-4 shrink-0 text-forest-200" aria-hidden="true" />
-              <a href={`tel:${contactInfo.phone}`} className="transition-colors hover:text-white">
+              <a href={`tel:${contactInfo.phone.replace(/\s/g, '')}`} className="transition-colors hover:text-white">
                 {contactInfo.phone}
               </a>
             </li>

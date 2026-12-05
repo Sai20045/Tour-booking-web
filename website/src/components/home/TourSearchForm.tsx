@@ -68,7 +68,7 @@ export default function TourSearchForm() {
               id={`${id}-destination`}
               type="text"
               list={`${id}-destination-options`}
-              placeholder="Where to?"
+              placeholder="Where in India?"
               value={destination}
               onChange={(event) => setDestination(event.target.value)}
               className={inputClass}
@@ -77,7 +77,7 @@ export default function TourSearchForm() {
             <datalist id={`${id}-destination-options`}>
               {destinations.map((item) => (
                 <option key={item.id} value={item.name}>
-                  {item.country}
+                  {item.state}
                 </option>
               ))}
             </datalist>

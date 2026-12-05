@@ -7,12 +7,12 @@ import ButtonLink from '../ui/ButtonLink'
 // The search bar (TourSearchSection) overlaps the bottom edge of this section.
 
 const heroImageBase =
-  'https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&q=80'
+  'https://images.unsplash.com/photo-1598091383021-15ddea10925d?auto=format&fit=crop&q=80'
 
 const stats = [
-  { value: '120+', label: 'Destinations' },
-  { value: '15k+', label: 'Happy travellers' },
-  { value: '4.9', label: 'Average rating' },
+  { value: '28', label: 'States covered' },
+  { value: '50k+', label: 'Happy travellers' },
+  { value: '4.8', label: 'Average rating' },
 ]
 
 export default function HeroSection() {
@@ -25,31 +25,32 @@ export default function HeroSection() {
             src={`${heroImageBase}&w=1600`}
             srcSet={`${heroImageBase}&w=800 800w, ${heroImageBase}&w=1600 1600w, ${heroImageBase}&w=2400 2400w`}
             sizes="(min-width: 1280px) 1216px, 100vw"
-            alt="Turquoise alpine lake with a wooden rowing boat, surrounded by forested mountains"
+            alt="Green Himalayan meadow in Kashmir with a grazing horse below snow-capped peaks"
             fetchPriority="high"
             className="absolute inset-0 -z-20 size-full object-cover motion-safe:animate-slow-zoom"
           />
           {/* Gradient overlay: bottom-up on mobile, left-to-right on larger screens */}
           <div
             aria-hidden="true"
-            className="absolute inset-0 -z-10 bg-linear-to-t from-forest-900/90 via-forest-900/50 to-forest-900/20 sm:bg-linear-to-r sm:from-forest-900/85 sm:via-forest-900/60 sm:to-transparent"
+            className="absolute inset-0 -z-10 bg-linear-to-t from-forest-900/90 via-forest-900/70 to-forest-900/60 sm:bg-linear-to-r sm:from-forest-900/85 sm:via-forest-900/60 sm:to-transparent"
           />
 
           <div className="w-full px-6 pt-20 pb-36 sm:px-12 sm:pb-40 lg:px-16">
             <div className="max-w-2xl">
               <p className="inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/10 px-4 py-1.5 text-sm font-medium text-white backdrop-blur-sm motion-safe:animate-fade-up">
                 <Leaf className="size-4 text-forest-200" aria-hidden="true" />
-                Sustainable travel, thoughtfully planned
+                Trusted holidays across India
               </p>
 
               <h1 className="mt-6 text-4xl leading-[1.1] font-semibold text-white motion-safe:animate-fade-up motion-safe:[animation-delay:120ms] sm:text-5xl lg:text-6xl">
-                Discover the world&apos;s most{' '}
-                <span className="text-forest-200 italic">breathtaking</span> places
+                Explore the{' '}
+                <span className="text-forest-200 italic">breathtaking</span> beauty of India
               </h1>
 
               <p className="mt-6 max-w-xl text-base leading-relaxed text-sand-100/90 motion-safe:animate-fade-up motion-safe:[animation-delay:240ms] sm:text-lg">
-                Handpicked tours to hidden lakes, ancient cities and untouched coastlines —
-                with small groups, local guides and everything taken care of.
+                From Himalayan meadows and Rajasthan&apos;s royal forts to Kerala&apos;s
+                backwaters — handpicked tour packages with local guides, comfortable stays and
+                transparent pricing in ₹.
               </p>
 
               <div className="mt-10 flex flex-wrap gap-3 motion-safe:animate-fade-up motion-safe:[animation-delay:360ms]">

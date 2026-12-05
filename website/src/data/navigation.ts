@@ -35,9 +35,9 @@ export const footerLinkGroups: FooterLinkGroup[] = [
   },
 ]
 
-// Placeholder contact details (dummy data — not a real business).
+// Placeholder contact details (dummy data — not a real business or phone number).
 export const contactInfo = {
-  address: '42 Evergreen Lane, Springfield',
-  phone: '+1 (555) 010-2030',
+  address: '12 MG Road, Bengaluru, Karnataka 560001',
+  phone: '+91 98765 43210',
   email: 'hello@wanderly.example',
 }

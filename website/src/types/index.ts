@@ -15,6 +15,7 @@ export interface Destination {
   id: string
   slug: string
   name: string
+  state: string // Indian state / union territory, e.g. "Rajasthan"
   country: string
   description: string
   imageUrl: string
