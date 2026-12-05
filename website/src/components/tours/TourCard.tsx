@@ -76,7 +76,9 @@ export default function TourCard({ tour, linkSearch }: TourCardProps) {
               </p>
               <p className="text-xs text-muted">per person</p>
             </div>
-            <span className="flex items-center gap-1 text-sm font-semibold text-forest-700 transition-transform group-hover:translate-x-0.5">
+            {/* pointer-events-none: this label is animated (transform), which would place it
+                ABOVE the stretched link and swallow clicks. Let clicks pass through. */}
+            <span className="pointer-events-none flex items-center gap-1 text-sm font-semibold text-forest-700 transition-transform group-hover:translate-x-0.5">
               Details
               <ArrowRight className="size-4" aria-hidden="true" />
             </span>
