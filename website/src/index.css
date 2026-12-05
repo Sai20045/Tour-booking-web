@@ -75,3 +75,10 @@
     @apply font-display;
   }
 }
+
+/* Small reusable class for form/filter labels */
+@layer components {
+  .filter-label {
+    @apply block text-xs font-semibold tracking-wider text-muted uppercase;
+  }
+}

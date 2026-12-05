@@ -11,18 +11,33 @@ export interface FooterLinkGroup {
   links: NavItem[]
 }
 
+// ---------- Destinations ----------
+
+export type Region = 'North India' | 'South India' | 'West India' | 'Himalayas' | 'Islands'
+
 export interface Destination {
   id: string
   slug: string
   name: string
   state: string // Indian state / union territory, e.g. "Rajasthan"
   country: string
+  region: Region
   description: string
   imageUrl: string
-  tourCount: number
 }
 
+// ---------- Tour packages ----------
+
 export type Difficulty = 'Easy' | 'Moderate' | 'Challenging'
+
+export type TourCategory =
+  | 'Heritage'
+  | 'Adventure'
+  | 'Beach'
+  | 'Nature'
+  | 'Spiritual'
+  | 'Honeymoon'
+  | 'Family'
 
 export interface TourPackage {
   id: string
@@ -30,10 +45,12 @@ export interface TourPackage {
   title: string
   destinationId: string
   destinationName: string
+  location: string // human-friendly route, e.g. "Alleppey & Munnar, Kerala"
+  category: TourCategory
   imageUrl: string
   durationDays: number
-  price: number
-  originalPrice?: number
+  price: number // per person, in INR (₹)
+  originalPrice?: number // shown struck-through when discounted
   rating: number
   reviewCount: number
   maxGroupSize: number
@@ -41,6 +58,8 @@ export interface TourPackage {
   highlights: string[]
   isFeatured: boolean
 }
+
+// ---------- Homepage content (used in later steps) ----------
 
 export interface Testimonial {
   id: string

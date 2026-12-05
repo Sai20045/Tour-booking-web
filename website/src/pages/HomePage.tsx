@@ -1,16 +1,20 @@
 import HeroSection from '../components/home/HeroSection'
 import TourSearchSection from '../components/home/TourSearchSection'
+import PopularDestinationsSection from '../components/home/PopularDestinationsSection'
+import FeaturedToursSection from '../components/home/FeaturedToursSection'
 
 // The homepage is just a list of sections, top to bottom.
 // Each section is its own component in components/home/.
-// Coming next: Popular Destinations, Featured Tours, Why Choose Us,
-// Special Offers, Testimonials, Newsletter.
+// Still to come: Why Choose Us, Special Offers, Testimonials, Newsletter.
 
 export default function HomePage() {
   return (
-    <div className="pb-24">
+    <>
+      <title>Wanderly – Tours &amp; Holiday Packages Across India</title>
       <HeroSection />
       <TourSearchSection />
-    </div>
+      <PopularDestinationsSection />
+      <FeaturedToursSection />
+    </>
   )
 }

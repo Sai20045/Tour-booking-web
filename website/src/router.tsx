@@ -2,6 +2,9 @@ import { createBrowserRouter } from 'react-router-dom'
 import Layout from './components/layout/Layout'
 import ComingSoon from './components/ui/ComingSoon'
 import HomePage from './pages/HomePage'
+import DestinationsPage from './pages/DestinationsPage'
+import ToursPage from './pages/ToursPage'
+import AboutPage from './pages/AboutPage'
 import NotFoundPage from './pages/NotFoundPage'
 
 // All website routes live here. Every route is a child of <Layout>,
@@ -14,9 +17,10 @@ export const router = createBrowserRouter([
     element: <Layout />,
     children: [
       { index: true, element: <HomePage /> },
-      { path: 'destinations', element: <ComingSoon title="Destinations" /> },
-      { path: 'tours', element: <ComingSoon title="Tour Packages" /> },
-      { path: 'about', element: <ComingSoon title="About Us" /> },
+      { path: 'destinations', element: <DestinationsPage /> },
+      { path: 'tours', element: <ToursPage /> },
+      { path: 'tours/:slug', element: <ComingSoon title="Tour Details" /> },
+      { path: 'about', element: <AboutPage /> },
       { path: 'contact', element: <ComingSoon title="Contact Us" /> },
       { path: 'login', element: <ComingSoon title="Login" /> },
       { path: 'register', element: <ComingSoon title="Sign Up" /> },
