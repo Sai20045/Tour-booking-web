@@ -3,7 +3,7 @@ import { cn } from '../../utils/cn'
 // Shared button styles, used by both <Button> and <ButtonLink>
 // so a "button" looks identical whether it performs an action or navigates.
 
-export type ButtonVariant = 'primary' | 'secondary' | 'outline' | 'ghost'
+export type ButtonVariant = 'primary' | 'secondary' | 'outline' | 'ghost' | 'light'
 export type ButtonSize = 'sm' | 'md' | 'lg'
 
 const baseClasses =
@@ -17,6 +17,8 @@ const variantClasses: Record<ButtonVariant, string> = {
   secondary: 'bg-sand-100 text-ink hover:bg-sand-200',
   outline: 'border border-forest-600 text-forest-700 hover:bg-forest-50',
   ghost: 'text-ink hover:bg-sand-100',
+  // For use on top of photos / dark backgrounds.
+  light: 'border border-white/60 bg-white/10 text-white backdrop-blur-sm hover:bg-white/20',
 }
 
 const sizeClasses: Record<ButtonSize, string> = {
