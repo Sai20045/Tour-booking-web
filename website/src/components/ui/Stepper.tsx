@@ -25,7 +25,7 @@ export default function Stepper({
   incrementLabel = 'Increase',
 }: StepperProps) {
   const buttonClass =
-    'flex size-8 items-center justify-center rounded-full border border-sand-300 text-ink transition-colors hover:border-forest-600 hover:text-forest-700 disabled:cursor-not-allowed disabled:opacity-40'
+    'flex size-8 items-center justify-center rounded-full border border-slate-300 text-ink transition-colors hover:border-brand-600 hover:text-brand-700 disabled:cursor-not-allowed disabled:opacity-40'
 
   return (
     <div role="group" aria-labelledby={labelledBy} className="flex items-center justify-between gap-3">

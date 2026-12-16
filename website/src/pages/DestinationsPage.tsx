@@ -1,9 +1,9 @@
 import { useState } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import { MapPinOff, Search } from 'lucide-react'
-import { destinations, regions, unsplash } from '../data/destinations'
-import { countToursByDestination } from '../data/tours'
-import type { Region } from '../types'
+import { useCatalog } from '../hooks/useCatalog'
+import { regions, type Region } from '../types'
+import { unsplash } from '../utils/images'
 import { cn } from '../utils/cn'
 import Container from '../components/ui/Container'
 import PageHeader from '../components/ui/PageHeader'
@@ -11,16 +11,18 @@ import EmptyState from '../components/ui/EmptyState'
 import Button from '../components/ui/Button'
 import CtaBanner from '../components/ui/CtaBanner'
 import DestinationCard from '../components/destinations/DestinationCard'
+import PageTitle from '../components/ui/PageTitle'
 
 // /destinations — browse all destinations, filter by region, search by name/state.
 // The region lives in the URL (?region=Himalayas) so it survives refresh and can be
 // linked to; the text search is local state because it changes on every keystroke.
 
 function isRegion(value: string | null): value is Region {
-  return value !== null && (regions as string[]).includes(value)
+  return value !== null && (regions as readonly string[]).includes(value)
 }
 
 export default function DestinationsPage() {
+  const { destinations } = useCatalog()
   const [searchParams, setSearchParams] = useSearchParams()
   const regionParam = searchParams.get('region')
   const activeRegion = isRegion(regionParam) ? regionParam : null
@@ -46,7 +48,7 @@ export default function DestinationsPage() {
 
   return (
     <>
-      <title>Destinations in India | Wanderly</title>
+      <PageTitle>Destinations in India</PageTitle>
 
       <PageHeader
         breadcrumb="Destinations"
@@ -73,8 +75,8 @@ export default function DestinationsPage() {
                     className={cn(
                       'rounded-full border px-4 py-2 text-sm font-medium transition-colors',
                       isActive
-                        ? 'border-forest-600 bg-forest-600 text-white'
-                        : 'border-sand-300 bg-white text-ink hover:border-forest-500 hover:text-forest-700',
+                        ? 'border-brand-600 bg-brand-600 text-white'
+                        : 'border-slate-300 bg-white text-ink hover:border-brand-500 hover:text-brand-700',
                     )}
                   >
                     {region ?? 'All regions'}
@@ -91,7 +93,7 @@ export default function DestinationsPage() {
                 placeholder="Search by name or state"
                 value={query}
                 onChange={(event) => setQuery(event.target.value)}
-                className="w-full rounded-full border border-sand-300 bg-white py-2.5 pr-4 pl-10 text-sm outline-none transition-colors focus:border-forest-500"
+                className="w-full rounded-full border border-slate-300 bg-white py-2.5 pr-4 pl-10 text-sm outline-none transition-colors focus:border-brand-500"
               />
             </div>
           </div>
@@ -106,7 +108,7 @@ export default function DestinationsPage() {
                 <DestinationCard
                   key={destination.id}
                   destination={destination}
-                  tourCount={countToursByDestination(destination.id)}
+                  tourCount={destination.tourCount}
                   showDescription
                 />
               ))}

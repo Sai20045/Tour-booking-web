@@ -1,8 +1,8 @@
 import { useMemo, useState } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import { CalendarDays, SearchX, SlidersHorizontal, Users, X } from 'lucide-react'
-import { tours } from '../data/tours'
-import { unsplash } from '../data/destinations'
+import { useCatalog } from '../hooks/useCatalog'
+import { unsplash } from '../utils/images'
 import { formatDate } from '../utils/format'
 import { cn } from '../utils/cn'
 import {
@@ -17,6 +17,7 @@ import EmptyState from '../components/ui/EmptyState'
 import Button from '../components/ui/Button'
 import TourCard from '../components/tours/TourCard'
 import TourFilterPanel, { type FilterKey } from '../components/tours/TourFilterPanel'
+import PageTitle from '../components/ui/PageTitle'
 
 // /tours — all tour packages with filters + sorting.
 //
@@ -27,12 +28,13 @@ import TourFilterPanel, { type FilterKey } from '../components/tours/TourFilterP
 // This is also how the homepage search bar hands its values to this page.
 
 export default function ToursPage() {
+  const { tours } = useCatalog()
   const [searchParams, setSearchParams] = useSearchParams()
   const [showMobileFilters, setShowMobileFilters] = useState(false)
 
   // useMemo: only recompute when the URL changes, not on every render.
   const filters = useMemo(() => parseTourFilters(searchParams), [searchParams])
-  const results = useMemo(() => filterAndSortTours(tours, filters), [filters])
+  const results = useMemo(() => filterAndSortTours(tours, filters), [tours, filters])
   const activeFilterCount = countActiveFilters(filters)
 
   const startDate = searchParams.get('startDate')
@@ -87,7 +89,7 @@ export default function ToursPage() {
 
   return (
     <>
-      <title>Tour Packages in India | Wanderly</title>
+      <PageTitle>Tour Packages in India</PageTitle>
 
       <PageHeader
         breadcrumb="Tours"
@@ -102,25 +104,25 @@ export default function ToursPage() {
         <Container>
           {/* Trip details carried over from the homepage search */}
           {hasTripDetails && (
-            <div className="mb-8 flex flex-wrap items-center gap-3 rounded-2xl bg-forest-50 px-5 py-4 text-sm text-forest-900">
+            <div className="mb-8 flex flex-wrap items-center gap-3 rounded-2xl bg-brand-50 px-5 py-4 text-sm text-slate-950">
               <span className="font-semibold">Your trip:</span>
               {(startDate || endDate) && (
                 <span className="flex items-center gap-1.5">
-                  <CalendarDays className="size-4 text-forest-600" aria-hidden="true" />
+                  <CalendarDays className="size-4 text-brand-600" aria-hidden="true" />
                   {startDate ? formatDate(startDate) : 'Flexible'} – {endDate ? formatDate(endDate) : 'Flexible'}
                 </span>
               )}
               {filters.travellers && (
                 <span className="flex items-center gap-1.5">
-                  <Users className="size-4 text-forest-600" aria-hidden="true" />
+                  <Users className="size-4 text-brand-600" aria-hidden="true" />
                   {filters.travellers} {filters.travellers === 1 ? 'guest' : 'guests'}
-                  <span className="text-forest-700/70">(showing tours that fit your group)</span>
+                  <span className="text-brand-700/70">(showing tours that fit your group)</span>
                 </span>
               )}
               <button
                 type="button"
                 onClick={clearTripDetails}
-                className="ml-auto flex items-center gap-1 font-medium text-forest-700 hover:underline"
+                className="ml-auto flex items-center gap-1 font-medium text-brand-700 hover:underline"
               >
                 <X className="size-4" aria-hidden="true" />
                 Clear
@@ -158,7 +160,7 @@ export default function ToursPage() {
                     <SlidersHorizontal className="size-4" aria-hidden="true" />
                     Filters
                     {activeFilterCount > 0 && (
-                      <span className="flex size-5 items-center justify-center rounded-full bg-forest-600 text-xs text-white">
+                      <span className="flex size-5 items-center justify-center rounded-full bg-brand-600 text-xs text-white">
                         {activeFilterCount}
                       </span>
                     )}
@@ -173,7 +175,7 @@ export default function ToursPage() {
                     onChange={(event) =>
                       updateParam('sort', event.target.value === 'popular' ? null : event.target.value)
                     }
-                    className="rounded-full border border-sand-300 bg-white px-4 py-2 text-sm font-medium outline-none focus:border-forest-500"
+                    className="rounded-full border border-slate-300 bg-white px-4 py-2 text-sm font-medium outline-none focus:border-brand-500"
                   >
                     {sortOptions.map((option) => (
                       <option key={option.value} value={option.value}>

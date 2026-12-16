@@ -43,13 +43,13 @@ export default function BookingCard({ tour, initialDate, initialTravellers }: Bo
   }
 
   return (
-    <div className="rounded-3xl bg-white p-6 shadow-lifted ring-1 ring-sand-200/70">
+    <div className="rounded-3xl bg-white p-6 shadow-lifted ring-1 ring-slate-200/70">
       {/* Price per person */}
       <div className="flex items-start justify-between gap-3">
         <div>
           <p className="text-sm text-muted">Starting from</p>
           <p className="flex items-baseline gap-2">
-            <span className="text-3xl font-bold text-forest-700">{formatINR(tour.price)}</span>
+            <span className="text-3xl font-bold text-brand-700">{formatINR(tour.price)}</span>
             {discount && tour.originalPrice && (
               <span className="text-muted line-through">{formatINR(tour.originalPrice)}</span>
             )}
@@ -57,7 +57,7 @@ export default function BookingCard({ tour, initialDate, initialTravellers }: Bo
           <p className="text-sm text-muted">per person</p>
         </div>
         {discount && (
-          <span className="rounded-full bg-forest-600 px-3 py-1 text-xs font-semibold text-white">
+          <span className="rounded-full bg-brand-600 px-3 py-1 text-xs font-semibold text-white">
             Save {discount}%
           </span>
         )}
@@ -70,9 +70,9 @@ export default function BookingCard({ tour, initialDate, initialTravellers }: Bo
           handleBook()
         }}
       >
-        <div className="rounded-2xl border border-sand-200 p-4 focus-within:border-forest-500">
+        <div className="rounded-2xl border border-slate-200 p-4 focus-within:border-brand-500">
           <label htmlFor={`${id}-date`} className="filter-label flex items-center gap-1.5">
-            <CalendarDays className="size-3.5 text-forest-600" aria-hidden="true" />
+            <CalendarDays className="size-3.5 text-brand-600" aria-hidden="true" />
             Departure date
           </label>
           <input
@@ -90,9 +90,9 @@ export default function BookingCard({ tour, initialDate, initialTravellers }: Bo
           />
         </div>
 
-        <div className="rounded-2xl border border-sand-200 p-4">
+        <div className="rounded-2xl border border-slate-200 p-4">
           <span id={`${id}-guests`} className="filter-label flex items-center gap-1.5">
-            <Users className="size-3.5 text-forest-600" aria-hidden="true" />
+            <Users className="size-3.5 text-brand-600" aria-hidden="true" />
             Guests (max {tour.maxGroupSize})
           </span>
           <div className="mt-2">
@@ -110,7 +110,7 @@ export default function BookingCard({ tour, initialDate, initialTravellers }: Bo
         </div>
 
         {/* Live price breakdown */}
-        <dl className="space-y-2 border-t border-dashed border-sand-300 pt-4 text-sm">
+        <dl className="space-y-2 border-t border-dashed border-slate-300 pt-4 text-sm">
           <div className="flex justify-between">
             <dt className="text-muted">
               {formatINR(tour.price)} × {travellers} {travellers === 1 ? 'guest' : 'guests'}
@@ -121,9 +121,9 @@ export default function BookingCard({ tour, initialDate, initialTravellers }: Bo
             <dt className="text-muted">GST ({GST_RATE * 100}%)</dt>
             <dd className="font-medium">{formatINR(price.gst)}</dd>
           </div>
-          <div className="flex justify-between border-t border-sand-200 pt-3 text-base">
+          <div className="flex justify-between border-t border-slate-200 pt-3 text-base">
             <dt className="font-semibold">Total</dt>
-            <dd className="font-bold text-forest-700">{formatINR(price.total)}</dd>
+            <dd className="font-bold text-brand-700">{formatINR(price.total)}</dd>
           </div>
         </dl>
 
@@ -140,16 +140,16 @@ export default function BookingCard({ tour, initialDate, initialTravellers }: Bo
 
       <ul className="mt-5 space-y-2 text-sm text-muted">
         <li className="flex items-center gap-2">
-          <ShieldCheck className="size-4 shrink-0 text-forest-600" aria-hidden="true" />
+          <ShieldCheck className="size-4 shrink-0 text-brand-600" aria-hidden="true" />
           Free cancellation up to 7 days before departure
         </li>
         <li className="flex items-center gap-2">
-          <MessageCircle className="size-4 shrink-0 text-forest-600" aria-hidden="true" />
+          <MessageCircle className="size-4 shrink-0 text-brand-600" aria-hidden="true" />
           <span>
             Questions?{' '}
             <Link
               to={`/contact?tour=${encodeURIComponent(tour.slug)}`}
-              className="font-medium text-forest-700 underline-offset-4 hover:underline"
+              className="font-medium text-brand-700 underline-offset-4 hover:underline"
             >
               Send an enquiry
             </Link>

@@ -1,38 +1,110 @@
 @import "tailwindcss";
 
+/* Your Trip brand: same orange + Plus Jakarta Sans as the admin panel. */
 @theme {
-  /* Typography */
-  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
-  --font-display: "Playfair Display", ui-serif, Georgia, serif;
+  /* Typography: one modern sans for everything; headings use heavier weights. */
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
 
-  /* Soft beige backgrounds */
-  --color-sand-50: #fdfbf7;
-  --color-sand-100: #f7f2e9;
-  --color-sand-200: #ede4d3;
-  --color-sand-300: #dccdb2;
-
-  /* Nature-inspired green accent */
-  --color-forest-50: #eef6f1;
-  --color-forest-100: #d5eadc;
-  --color-forest-200: #acd4ba;
-  --color-forest-500: #2f7d5b;
-  --color-forest-600: #256a4c;
-  --color-forest-700: #1d533c;
-  --color-forest-900: #12321f;
+  /* Warm orange accent (brand-600 is the primary colour) */
+  --color-brand-50: #fff7ed;
+  --color-brand-100: #ffedd5;
+  --color-brand-200: #fed7aa;
+  --color-brand-300: #fdba74;
+  --color-brand-400: #fb923c;
+  --color-brand-500: #f97316;
+  --color-brand-600: #ea580c;
+  --color-brand-700: #c2410c;
+  --color-brand-800: #9a3412;
+  --color-brand-900: #7c2d12;
 
   /* Text */
-  --color-ink: #1f2a24;
-  --color-muted: #6b7570;
+  --color-ink: #0f172a;
+  --color-muted: #475569;
 
-  /* Subtle card shadow */
-  --shadow-soft: 0 4px 24px -6px rgb(31 42 36 / 0.08);
-  --shadow-lifted: 0 20px 50px -12px rgb(31 42 36 / 0.18);
+  /* Shadows */
+  --shadow-soft: 0 1px 2px rgb(15 23 42 / 0.04), 0 8px 24px -8px rgb(15 23 42 / 0.08);
+  --shadow-lifted: 0 24px 60px -16px rgb(15 23 42 / 0.25);
+  --shadow-glow: 0 10px 30px -8px rgb(234 88 12 / 0.55);
 
   /* Animations — use as `motion-safe:animate-fade-up` so users who
      prefer reduced motion don't see them. */
   --animate-fade-up: fade-up 0.8s cubic-bezier(0.22, 1, 0.36, 1) both;
   --animate-fade-in: fade-in 1.2s ease-out both;
   --animate-slow-zoom: slow-zoom 20s ease-out both;
+  --animate-marquee: marquee 40s linear infinite;
+  --animate-ken-burns: ken-burns 7s ease-out both;
+  --animate-slide-down: slide-down 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+  --animate-word-in: word-in 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+  --animate-gradient-pan: gradient-pan 4s ease-in-out infinite alternate;
+  --animate-progress: progress linear both;
+
+  /* Slideshow photo: slow zoom + drift while it is on screen */
+  @keyframes ken-burns {
+    from {
+      transform: scale(1.18) translate3d(-1.5%, -1%, 0);
+    }
+    to {
+      transform: scale(1.02) translate3d(0, 0, 0);
+    }
+  }
+
+  /* Navbar entrance */
+  @keyframes slide-down {
+    from {
+      opacity: 0;
+      transform: translateY(-100%);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  /* Headline words rise out of a blur, one after another */
+  @keyframes word-in {
+    from {
+      opacity: 0;
+      transform: translateY(0.45em) rotate(2deg);
+      filter: blur(10px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+      filter: blur(0);
+    }
+  }
+
+  /* Shimmer across the orange gradient text */
+  @keyframes gradient-pan {
+    from {
+      background-position: 0% 50%;
+    }
+    to {
+      background-position: 100% 50%;
+    }
+  }
+
+  /* Slideshow progress bars */
+  @keyframes progress {
+    from {
+      transform: scaleX(0);
+    }
+    to {
+      transform: scaleX(1);
+    }
+  }
+
+  /* Light sweeping across a button */
+  @keyframes shine {
+    0%,
+    60% {
+      transform: translateX(-120%) skewX(-20deg);
+    }
+    100% {
+      transform: translateX(220%) skewX(-20deg);
+    }
+  }
 
   @keyframes fade-up {
     from {
@@ -62,23 +134,74 @@
       transform: scale(1);
     }
   }
+
+  @keyframes marquee {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(-50%);
+    }
+  }
 }
 
 @layer base {
   html {
     scroll-behavior: smooth;
+    scroll-padding-top: 6rem; /* keep #anchors clear of the fixed navbar */
   }
   body {
-    @apply bg-white font-sans text-ink antialiased;
+    @apply bg-white font-sans text-ink antialiased selection:bg-brand-500 selection:text-white;
   }
-  h1, h2, h3 {
-    @apply font-display;
+  h1,
+  h2,
+  h3 {
+    @apply font-display tracking-tight text-balance;
   }
 }
 
-/* Small reusable class for form/filter labels */
 @layer components {
+  /* Small reusable class for form/filter labels */
   .filter-label {
-    @apply block text-xs font-semibold tracking-wider text-muted uppercase;
+    @apply block text-xs font-bold tracking-wider text-muted uppercase;
+  }
+
+  /* Orange gradient text for highlighted words in headlines */
+  .text-gradient {
+    @apply bg-linear-to-r from-brand-300 via-amber-200 to-brand-400 bg-size-[200%_auto] bg-clip-text text-transparent motion-safe:animate-gradient-pan;
+  }
+
+  /* A soft light that sweeps across a button every few seconds */
+  .btn-shine {
+    @apply relative isolate overflow-hidden;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .btn-shine::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      width: 40%;
+      background: linear-gradient(90deg, transparent, rgb(255 255 255 / 0.45), transparent);
+      animation: shine 3.5s ease-in-out infinite;
+      pointer-events: none;
+    }
+  }
+
+  /* Scroll-reveal: <Reveal> adds .is-visible when the element scrolls into view.
+     Only hidden when motion is allowed, so nothing is ever stuck invisible. */
+  @media (prefers-reduced-motion: no-preference) {
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition:
+        opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1),
+        transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+      transition-delay: var(--reveal-delay, 0ms);
+    }
+    .reveal.is-visible {
+      opacity: 1;
+      transform: none;
+    }
   }
 }
