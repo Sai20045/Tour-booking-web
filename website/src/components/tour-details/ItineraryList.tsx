@@ -17,10 +17,10 @@ export default function ItineraryList({ days }: ItineraryListProps) {
         <li key={day.day}>
           <details
             open={day.day === 1}
-            className="group rounded-2xl border border-sand-200 bg-white transition-colors open:border-forest-200 open:bg-forest-50/40"
+            className="group rounded-2xl border border-slate-200 bg-white transition-colors open:border-brand-200 open:bg-brand-50/40"
           >
             <summary className="flex cursor-pointer list-none items-center gap-4 p-4 sm:p-5 [&::-webkit-details-marker]:hidden">
-              <span className="flex size-11 shrink-0 flex-col items-center justify-center rounded-xl bg-forest-600 text-white">
+              <span className="flex size-11 shrink-0 flex-col items-center justify-center rounded-xl bg-brand-600 text-white">
                 <span className="text-[10px] leading-none font-medium uppercase">Day</span>
                 <span className="text-base leading-tight font-bold">{day.day}</span>
               </span>
@@ -37,13 +37,13 @@ export default function ItineraryList({ days }: ItineraryListProps) {
                 <div className="mt-3 flex flex-wrap gap-x-5 gap-y-1 text-sm text-ink">
                   {day.meals && (
                     <span className="flex items-center gap-1.5">
-                      <UtensilsCrossed className="size-4 text-forest-600" aria-hidden="true" />
+                      <UtensilsCrossed className="size-4 text-brand-600" aria-hidden="true" />
                       {day.meals.join(', ')}
                     </span>
                   )}
                   {day.stay && (
                     <span className="flex items-center gap-1.5">
-                      <BedDouble className="size-4 text-forest-600" aria-hidden="true" />
+                      <BedDouble className="size-4 text-brand-600" aria-hidden="true" />
                       Overnight: {day.stay}
                     </span>
                   )}

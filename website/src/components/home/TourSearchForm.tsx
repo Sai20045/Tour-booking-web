@@ -1,7 +1,7 @@
 import { useId, useState, type ReactNode } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { CalendarDays, MapPin, Search, Users } from 'lucide-react'
-import { destinations } from '../../data/destinations'
+import { useCatalog } from '../../hooks/useCatalog'
 import { getTodayInputValue } from '../../utils/date'
 import Button from '../ui/Button'
 import Stepper from '../ui/Stepper'
@@ -17,6 +17,7 @@ const MAX_TRAVELLERS = 20
 
 export default function TourSearchForm() {
   const navigate = useNavigate()
+  const { destinations } = useCatalog()
   const id = useId() // unique ids so <label htmlFor> matches the right <input>
 
   // Lazy initializer: today's date is calculated once, not on every render.
@@ -59,10 +60,10 @@ export default function TourSearchForm() {
         event.preventDefault()
         handleSearch()
       }}
-      className="rounded-3xl bg-white p-3 shadow-lifted ring-1 ring-sand-200/70 sm:p-4"
+      className="rounded-[28px] bg-white/95 p-2.5 shadow-lifted ring-1 ring-white/40 backdrop-blur-xl sm:p-3"
     >
       <div className="flex flex-col gap-3 lg:flex-row lg:items-center">
-        <div className="grid flex-1 gap-1 sm:grid-cols-2 lg:grid-cols-4 lg:divide-x lg:divide-sand-200">
+        <div className="grid flex-1 gap-1 sm:grid-cols-2 lg:grid-cols-4 lg:divide-x lg:divide-slate-200">
           {/* Destination — free text with suggestions from our destinations list */}
           <SearchField label="Destination" htmlFor={`${id}-destination`} icon={<MapPin />}>
             <input
@@ -126,7 +127,7 @@ export default function TourSearchForm() {
           </SearchField>
         </div>
 
-        <Button type="submit" size="lg" className="w-full lg:h-14 lg:w-auto lg:px-8">
+        <Button type="submit" size="lg" className="w-full lg:h-16 lg:w-auto lg:px-9">
           <Search className="size-5" aria-hidden="true" />
           Search
         </Button>
@@ -153,10 +154,10 @@ interface SearchFieldProps {
 
 function SearchField({ label, icon, children, htmlFor, labelId }: SearchFieldProps) {
   const labelClass =
-    'flex items-center gap-1.5 text-xs font-semibold tracking-wider text-muted uppercase [&_svg]:size-3.5 [&_svg]:text-forest-600'
+    'flex items-center gap-1.5 text-xs font-bold tracking-wider text-muted uppercase [&_svg]:size-3.5 [&_svg]:text-brand-600'
 
   return (
-    <div className="rounded-2xl px-4 py-3 transition-colors focus-within:bg-sand-50 hover:bg-sand-50 lg:rounded-none lg:first:rounded-l-2xl lg:last:rounded-r-2xl">
+    <div className="rounded-2xl px-4 py-3 transition-colors focus-within:bg-slate-50 hover:bg-slate-50 lg:rounded-none lg:first:rounded-l-2xl lg:last:rounded-r-2xl">
       {htmlFor ? (
         <label htmlFor={htmlFor} className={labelClass}>
           {icon}

@@ -1,5 +1,5 @@
 // Shared TypeScript types for the customer website.
-// In Phase 6 these will mirror the shapes returned by the backend API.
+// They mirror the shapes returned by the backend API (backend/src/lib/serializers.ts).
 
 export interface NavItem {
   label: string
@@ -13,6 +13,8 @@ export interface FooterLinkGroup {
 
 // ---------- Destinations ----------
 
+export const regions = ['North India', 'South India', 'West India', 'Himalayas', 'Islands'] as const
+
 export type Region = 'North India' | 'South India' | 'West India' | 'Himalayas' | 'Islands'
 
 export interface Destination {
@@ -24,6 +26,7 @@ export interface Destination {
   region: Region
   description: string
   imageUrl: string
+  tourCount: number // published tours in this destination
 }
 
 // ---------- Tour packages ----------
@@ -80,6 +83,35 @@ export interface TourDetails {
   exclusions: string[]
 }
 
+// GET /tours/:slug
+export interface TourWithDetails extends TourPackage {
+  details: TourDetails
+  similarTours: TourPackage[]
+}
+
+// ---------- Booking requests ----------
+
+export interface BookingRequest {
+  tourSlug: string
+  travelDate: string // "YYYY-MM-DD"
+  travellers: number
+  customerName: string
+  customerEmail: string
+  customerPhone: string
+  notes?: string
+}
+
+export interface BookingConfirmation {
+  reference: string
+  tourTitle: string
+  travelDate: string
+  travellers: number
+  subtotal: number
+  gst: number
+  total: number
+  status: string
+}
+
 // ---------- Homepage content (used in later steps) ----------
 
 export interface Testimonial {
@@ -99,4 +131,47 @@ export interface Offer {
   discountPercent: number
   imageUrl: string
   validUntil: string
+}
+
+// ---------- Editable website text (GET /content, edited in the admin) ----------
+
+export interface Stat {
+  value: string
+  label: string
+}
+
+export type ValueIcon = 'compass' | 'rupee' | 'shield' | 'leaf' | 'heart' | 'star' | 'users' | 'map'
+
+export interface SiteContent {
+  general: {
+    siteName: string
+    tagline: string
+    footerText: string
+    contact: { address: string; phone: string; email: string }
+  }
+  home: {
+    heroBadge: string
+    heroTitle: string
+    heroHighlight: string // part of heroTitle shown in green italics
+    heroSubtitle: string
+    heroImageUrl: string
+    heroImageAlt: string
+    stats: Stat[]
+  }
+  about: {
+    headerTitle: string
+    headerSubtitle: string
+    headerImageUrl: string
+    storyTitle: string
+    storyParagraphs: string[]
+    storyPoints: string[]
+    badgeValue: string
+    badgeLabel: string
+    stats: Stat[]
+    values: { icon: ValueIcon; title: string; description: string }[]
+    milestones: { year: string; title: string; description: string }[]
+    team: { name: string; role: string; bio: string }[]
+    ctaTitle: string
+    ctaSubtitle: string
+  }
 }

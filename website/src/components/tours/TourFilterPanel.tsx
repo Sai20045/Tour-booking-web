@@ -1,6 +1,6 @@
 import { useId } from 'react'
 import { Search } from 'lucide-react'
-import { destinations } from '../../data/destinations'
+import { useCatalog } from '../../hooks/useCatalog'
 import { formatINR } from '../../utils/format'
 import { cn } from '../../utils/cn'
 import {
@@ -27,16 +27,17 @@ interface TourFilterPanelProps {
 
 export default function TourFilterPanel({ filters, onChange, onReset }: TourFilterPanelProps) {
   const id = useId()
+  const { destinations } = useCatalog()
   const priceValue = filters.maxPrice ?? PRICE_MAX
 
   return (
-    <div className="space-y-7 rounded-2xl bg-white p-5 shadow-soft ring-1 ring-sand-200/70 sm:p-6">
+    <div className="space-y-7 rounded-2xl bg-white p-5 shadow-soft ring-1 ring-slate-200/70 sm:p-6">
       <div className="flex items-center justify-between">
-        <h2 className="font-sans text-lg font-semibold">Filters</h2>
+        <h2 className="font-sans text-lg font-bold">Filters</h2>
         <button
           type="button"
           onClick={onReset}
-          className="text-sm font-medium text-forest-700 underline-offset-4 hover:underline"
+          className="text-sm font-medium text-brand-700 underline-offset-4 hover:underline"
         >
           Reset all
         </button>
@@ -55,7 +56,7 @@ export default function TourFilterPanel({ filters, onChange, onReset }: TourFilt
             placeholder="Tour name or place"
             value={filters.query}
             onChange={(event) => onChange('q', event.target.value || null)}
-            className="w-full rounded-xl border border-sand-200 bg-sand-50 py-2.5 pr-3 pl-9 text-sm outline-none transition-colors focus:border-forest-500 focus:bg-white"
+            className="w-full rounded-xl border border-slate-200 bg-slate-50 py-2.5 pr-3 pl-9 text-sm outline-none transition-colors focus:border-brand-500 focus:bg-white"
           />
         </div>
       </div>
@@ -69,7 +70,7 @@ export default function TourFilterPanel({ filters, onChange, onReset }: TourFilt
           id={`${id}-destination`}
           value={filters.destination}
           onChange={(event) => onChange('destination', event.target.value || null)}
-          className="mt-2 w-full rounded-xl border border-sand-200 bg-sand-50 px-3 py-2.5 text-sm outline-none transition-colors focus:border-forest-500 focus:bg-white"
+          className="mt-2 w-full rounded-xl border border-slate-200 bg-slate-50 px-3 py-2.5 text-sm outline-none transition-colors focus:border-brand-500 focus:bg-white"
         >
           <option value="">All destinations</option>
           {/* If the user typed a custom place in the homepage search, keep it selectable */}
@@ -99,8 +100,8 @@ export default function TourFilterPanel({ filters, onChange, onReset }: TourFilt
                 className={cn(
                   'rounded-full border px-3.5 py-1.5 text-sm font-medium transition-colors',
                   isActive
-                    ? 'border-forest-600 bg-forest-600 text-white'
-                    : 'border-sand-300 text-ink hover:border-forest-500 hover:text-forest-700',
+                    ? 'border-brand-600 bg-brand-600 text-white'
+                    : 'border-slate-300 text-ink hover:border-brand-500 hover:text-brand-700',
                 )}
               >
                 {category}
@@ -122,7 +123,7 @@ export default function TourFilterPanel({ filters, onChange, onReset }: TourFilt
                 value={option.value}
                 checked={(filters.duration ?? '') === option.value}
                 onChange={() => onChange('duration', option.value || null)}
-                className="size-4 accent-forest-600"
+                className="size-4 accent-brand-600"
               />
               {option.label}
             </label>
@@ -136,7 +137,7 @@ export default function TourFilterPanel({ filters, onChange, onReset }: TourFilt
           <label htmlFor={`${id}-price`} className="filter-label">
             Max price
           </label>
-          <span className="text-sm font-semibold text-forest-700">
+          <span className="text-sm font-semibold text-brand-700">
             {priceValue >= PRICE_MAX ? 'Any' : formatINR(priceValue)}
           </span>
         </div>
@@ -151,7 +152,7 @@ export default function TourFilterPanel({ filters, onChange, onReset }: TourFilt
             const value = Number(event.target.value)
             onChange('maxPrice', value >= PRICE_MAX ? null : String(value))
           }}
-          className="mt-3 w-full accent-forest-600"
+          className="mt-3 w-full accent-brand-600"
         />
         <div className="mt-1 flex justify-between text-xs text-muted">
           <span>{formatINR(PRICE_MIN)}</span>

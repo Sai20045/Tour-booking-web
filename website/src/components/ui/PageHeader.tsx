@@ -2,9 +2,10 @@ import type { ReactNode } from 'react'
 import { Link } from 'react-router-dom'
 import { ChevronRight } from 'lucide-react'
 import Container from './Container'
+import AnimatedHeadline from './AnimatedHeadline'
 
-// Banner at the top of inner pages (Destinations, Tours, About):
-// background photo, breadcrumb, title and subtitle. A shorter cousin of the hero.
+// Full-width photo banner at the top of inner pages (Destinations, Tours, About):
+// breadcrumb, title and subtitle. The navbar floats over it (see router.tsx).
 
 interface PageHeaderProps {
   title: string
@@ -26,44 +27,38 @@ export default function PageHeader({
   children,
 }: PageHeaderProps) {
   return (
-    <section className="pt-4 sm:pt-6">
-      <Container>
-        <div className="relative isolate overflow-hidden rounded-3xl bg-forest-900 px-6 py-16 sm:px-12 sm:py-20 lg:px-16 lg:py-24">
-          <img
-            src={imageUrl}
-            alt={imageAlt}
-            fetchPriority="high"
-            className="absolute inset-0 -z-20 size-full object-cover motion-safe:animate-fade-in"
-          />
-          <div
-            aria-hidden="true"
-            className="absolute inset-0 -z-10 bg-linear-to-r from-forest-900/90 via-forest-900/70 to-forest-900/40"
-          />
+    <section className="relative isolate overflow-hidden bg-slate-950">
+      <img
+        src={imageUrl}
+        alt={imageAlt}
+        fetchPriority="high"
+        className="absolute inset-0 -z-20 size-full object-cover motion-safe:animate-slow-zoom"
+      />
+      <div aria-hidden="true" className="absolute inset-0 -z-10 bg-linear-to-r from-slate-950/90 via-slate-950/60 to-slate-950/30" />
+      <div aria-hidden="true" className="absolute inset-x-0 bottom-0 -z-10 h-32 bg-linear-to-t from-slate-950/60 to-transparent" />
 
-          <nav aria-label="Breadcrumb">
-            <ol className="flex items-center gap-1.5 text-sm text-sand-200">
-              <li>
-                <Link to="/" className="transition-colors hover:text-white">
-                  Home
-                </Link>
-              </li>
-              <li aria-hidden="true">
-                <ChevronRight className="size-4" />
-              </li>
-              <li aria-current="page" className="font-medium text-white">
-                {breadcrumb}
-              </li>
-            </ol>
-          </nav>
+      <Container className="pt-36 pb-16 sm:pt-44 sm:pb-24">
+        <nav aria-label="Breadcrumb">
+          <ol className="inline-flex items-center gap-1.5 rounded-full motion-safe:animate-fade-up border border-white/15 bg-white/10 px-4 py-1.5 text-sm text-slate-200 backdrop-blur-md">
+            <li>
+              <Link to="/" className="transition-colors hover:text-white">
+                Home
+              </Link>
+            </li>
+            <li aria-hidden="true">
+              <ChevronRight className="size-4" />
+            </li>
+            <li aria-current="page" className="font-semibold text-white">
+              {breadcrumb}
+            </li>
+          </ol>
+        </nav>
 
-          <div className="mt-6 max-w-2xl motion-safe:animate-fade-up">
-            {eyebrow && (
-              <p className="text-sm font-semibold tracking-widest text-forest-200 uppercase">{eyebrow}</p>
-            )}
-            <h1 className="mt-2 text-4xl font-semibold text-white sm:text-5xl">{title}</h1>
-            {subtitle && <p className="mt-4 text-base leading-relaxed text-sand-100/90 sm:text-lg">{subtitle}</p>}
-            {children}
-          </div>
+        <div className="mt-6 max-w-3xl">
+          {eyebrow && <p className="text-sm font-bold tracking-widest text-brand-300 uppercase motion-safe:animate-fade-up">{eyebrow}</p>}
+          <AnimatedHeadline text={title} className="mt-3 text-4xl font-extrabold text-white sm:text-6xl" delay={120} />
+          {subtitle && <p className="mt-5 max-w-2xl text-base leading-relaxed text-slate-200 motion-safe:animate-fade-up motion-safe:[animation-delay:450ms] sm:text-lg">{subtitle}</p>}
+          {children}
         </div>
       </Container>
     </section>

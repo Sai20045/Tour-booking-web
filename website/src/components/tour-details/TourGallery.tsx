@@ -13,7 +13,7 @@ export default function TourGallery({ images, title }: TourGalleryProps) {
 
   return (
     <div>
-      <div className="relative aspect-[16/10] overflow-hidden rounded-3xl bg-sand-100 sm:aspect-[16/8]">
+      <div className="relative aspect-[16/10] overflow-hidden rounded-3xl bg-slate-100 sm:aspect-[16/8]">
         {/* key forces React to create a new <img>, which re-runs the fade-in */}
         <img
           key={images[activeIndex]}
@@ -38,7 +38,7 @@ export default function TourGallery({ images, title }: TourGalleryProps) {
               aria-pressed={index === activeIndex}
               className={cn(
                 'h-16 w-24 shrink-0 overflow-hidden rounded-xl ring-2 ring-offset-2 transition sm:h-20 sm:w-32',
-                index === activeIndex ? 'ring-forest-600' : 'opacity-70 ring-transparent hover:opacity-100',
+                index === activeIndex ? 'ring-brand-600' : 'opacity-70 ring-transparent hover:opacity-100',
               )}
             >
               <img src={image} alt="" loading="lazy" className="size-full object-cover" />
