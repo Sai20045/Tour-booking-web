@@ -1,6 +1,6 @@
 import { useId, useState, type ReactNode } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
-import { CalendarDays, CircleCheck, MapPinOff, ShieldCheck, Users } from 'lucide-react'
+import { CalendarDays, CircleAlert, CircleCheck, MapPinOff, ShieldCheck, Users } from 'lucide-react'
 import { createBooking } from '../api/catalog'
 import { getApiErrorMessage, getApiFieldErrors } from '../api/client'
 import { useCatalog } from '../hooks/useCatalog'
@@ -8,6 +8,7 @@ import type { BookingConfirmation, TourPackage } from '../types'
 import { formatDate, formatDuration, formatINR } from '../utils/format'
 import { calculateBookingPrice, GST_RATE } from '../utils/pricing'
 import { getTodayInputValue } from '../utils/date'
+import { formatMobile, suggestEmail, toMobileDigits, validateEmail, validateMobile, validateName } from '../utils/validation'
 import { cn } from '../utils/cn'
 import Container from '../components/ui/Container'
 import Button from '../components/ui/Button'
@@ -68,24 +69,53 @@ function CheckoutForm({ tour, date, travellers }: CheckoutFormProps) {
   const [isSubmitting, setIsSubmitting] = useState(false)
   const [error, setError] = useState<string | null>(null)
   const [fieldErrors, setFieldErrors] = useState<Record<string, string>>({})
+  const [touched, setTouched] = useState<Partial<Record<ContactField, boolean>>>({})
   const [confirmation, setConfirmation] = useState<BookingConfirmation | null>(null)
 
   const price = calculateBookingPrice(tour.price, travellers)
 
+  // Checked in the browser as the visitor types; the server checks again.
+  const clientErrors: Record<ContactField, string | null> = {
+    customerName: validateName(name),
+    customerEmail: validateEmail(email),
+    customerPhone: validateMobile(phone),
+  }
+  // Show a field's own problem once it has been left (or the form submitted);
+  // otherwise fall back to what the server said about it.
+  const errorFor = (field: ContactField) =>
+    (touched[field] ? clientErrors[field] : null) ?? fieldErrors[field] ?? undefined
+  const emailSuggestion = clientErrors.customerEmail ? null : suggestEmail(email)
+
+  const markTouched = (field: ContactField) => setTouched((current) => ({ ...current, [field]: true }))
+  const clearServerError = (field: ContactField) =>
+    setFieldErrors((current) => {
+      if (!(field in current)) return current
+      const { [field]: _removed, ...rest } = current
+      return rest
+    })
+
   const handleSubmit = async (event: React.FormEvent<HTMLFormElement>) => {
     event.preventDefault()
-    setIsSubmitting(true)
     setError(null)
+    setTouched({ customerName: true, customerEmail: true, customerPhone: true })
+
+    const firstInvalid = CONTACT_FIELDS.find((field) => clientErrors[field])
+    if (firstInvalid) {
+      document.getElementById(`${id}-${firstInvalid}`)?.focus()
+      return
+    }
+
+    setIsSubmitting(true)
     setFieldErrors({})
     try {
       const result = await createBooking({
         tourSlug: tour.slug,
         travelDate: date,
         travellers,
-        customerName: name,
-        customerEmail: email,
-        customerPhone: phone,
-        notes: notes || undefined,
+        customerName: name.trim(),
+        customerEmail: email.trim().toLowerCase(),
+        customerPhone: `+91${phone}`,
+        notes: notes.trim() || undefined,
       })
       setConfirmation(result)
       window.scrollTo({ top: 0 })
@@ -107,39 +137,88 @@ function CheckoutForm({ tour, date, travellers }: CheckoutFormProps) {
 
       <div className="mt-10 grid gap-10 lg:grid-cols-[1fr_380px]">
         <form onSubmit={handleSubmit} noValidate className="space-y-5" aria-describedby={error ? `${id}-error` : undefined}>
-          <Field id={`${id}-name`} label="Full name" error={fieldErrors.customerName}>
+          <Field id={`${id}-customerName`} label="Full name" error={errorFor('customerName')}>
             <input
-              id={`${id}-name`}
+              id={`${id}-customerName`}
               required
               autoComplete="name"
+              maxLength={100}
               value={name}
-              onChange={(event) => setName(event.target.value)}
-              className={inputClass(fieldErrors.customerName)}
+              onChange={(event) => {
+                setName(event.target.value)
+                clearServerError('customerName')
+              }}
+              onBlur={() => markTouched('customerName')}
+              {...invalidProps(`${id}-customerName`, errorFor('customerName'))}
+              className={inputClass(errorFor('customerName'))}
             />
           </Field>
           <div className="grid gap-5 sm:grid-cols-2">
-            <Field id={`${id}-email`} label="Email" error={fieldErrors.customerEmail}>
+            <Field
+              id={`${id}-customerEmail`}
+              label="Email"
+              error={errorFor('customerEmail')}
+              hint={
+                emailSuggestion && (
+                  <>
+                    Did you mean{' '}
+                    <button
+                      type="button"
+                      onClick={() => setEmail(emailSuggestion)}
+                      className="font-semibold text-brand-700 underline underline-offset-2 hover:text-brand-800"
+                    >
+                      {emailSuggestion}
+                    </button>
+                    ?
+                  </>
+                )
+              }
+            >
               <input
-                id={`${id}-email`}
+                id={`${id}-customerEmail`}
                 type="email"
+                inputMode="email"
                 required
                 autoComplete="email"
+                autoCapitalize="none"
+                spellCheck={false}
+                maxLength={254}
+                placeholder="name@gmail.com"
                 value={email}
-                onChange={(event) => setEmail(event.target.value)}
-                className={inputClass(fieldErrors.customerEmail)}
+                onChange={(event) => {
+                  setEmail(event.target.value)
+                  clearServerError('customerEmail')
+                }}
+                onBlur={() => markTouched('customerEmail')}
+                {...invalidProps(`${id}-customerEmail`, errorFor('customerEmail'))}
+                className={inputClass(errorFor('customerEmail'))}
               />
             </Field>
-            <Field id={`${id}-phone`} label="Mobile number" error={fieldErrors.customerPhone}>
-              <input
-                id={`${id}-phone`}
-                type="tel"
-                required
-                autoComplete="tel"
-                placeholder="+91 98765 43210"
-                value={phone}
-                onChange={(event) => setPhone(event.target.value)}
-                className={inputClass(fieldErrors.customerPhone)}
-              />
+            <Field id={`${id}-customerPhone`} label="Mobile number" error={errorFor('customerPhone')}>
+              <div className="relative">
+                <span
+                  className="pointer-events-none absolute inset-y-0 left-0 mt-1.5 flex items-center border-r border-slate-200 pl-4 pr-3 font-medium text-muted"
+                  aria-hidden="true"
+                >
+                  +91
+                </span>
+                <input
+                  id={`${id}-customerPhone`}
+                  type="tel"
+                  inputMode="numeric"
+                  required
+                  autoComplete="tel-national"
+                  placeholder="98765 43210"
+                  value={formatMobile(phone)}
+                  onChange={(event) => {
+                    setPhone(toMobileDigits(event.target.value))
+                    clearServerError('customerPhone')
+                  }}
+                  onBlur={() => markTouched('customerPhone')}
+                  {...invalidProps(`${id}-customerPhone`, errorFor('customerPhone'))}
+                  className={cn(inputClass(errorFor('customerPhone')), 'pl-[4.25rem] tabular-nums')}
+                />
+              </div>
             </Field>
           </div>
           <Field id={`${id}-notes`} label="Anything we should know? (optional)" error={fieldErrors.notes}>
@@ -257,17 +336,35 @@ const inputClass = (error?: string) =>
     error ? 'border-red-400' : 'border-slate-200',
   )
 
-function Field({ id, label, error, children }: { id: string; label: string; error?: string; children: ReactNode }) {
+type ContactField = 'customerName' | 'customerEmail' | 'customerPhone'
+const CONTACT_FIELDS: ContactField[] = ['customerName', 'customerEmail', 'customerPhone']
+
+// Links an input to its error message for screen readers.
+const invalidProps = (inputId: string, error?: string) =>
+  error ? { 'aria-invalid': true, 'aria-describedby': `${inputId}-message` } : {}
+
+interface FieldProps {
+  id: string
+  label: string
+  error?: string
+  hint?: ReactNode
+  children: ReactNode
+}
+
+function Field({ id, label, error, hint, children }: FieldProps) {
   return (
     <div>
       <label htmlFor={id} className="text-sm font-medium text-ink">
         {label}
       </label>
       {children}
-      {error && (
-        <p role="alert" className="mt-1.5 text-sm text-red-600">
+      {error ? (
+        <p id={`${id}-message`} role="alert" className="mt-1.5 flex items-start gap-1.5 text-sm text-red-600">
+          <CircleAlert className="mt-0.5 size-4 shrink-0" aria-hidden="true" />
           {error}
         </p>
+      ) : (
+        hint && <p className="mt-1.5 text-sm text-muted">{hint}</p>
       )}
     </div>
   )
