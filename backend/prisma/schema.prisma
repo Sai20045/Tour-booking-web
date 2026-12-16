@@ -1,0 +1,135 @@
+// Database schema for the Your Trip tour booking platform.
+// After changing this file run `npm run db:migrate` (creates a migration and
+// regenerates the client).
+
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+// ---------- Admin users ----------
+
+// Only a bcrypt hash of the password is stored, never the password itself.
+model Admin {
+  id           String   @id @default(cuid())
+  email        String   @unique
+  name         String
+  passwordHash String
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
+
+// ---------- Editable website text ----------
+
+// One row per section ("general", "home", "about"). The shape of `data` is
+// defined and validated in src/lib/siteContent.ts.
+model SiteContent {
+  key       String   @id
+  data      Json
+  updatedAt DateTime @updatedAt
+}
+
+// ---------- Catalogue ----------
+
+model Destination {
+  id          String   @id @default(cuid())
+  slug        String   @unique
+  name        String
+  state       String // Indian state / union territory, e.g. "Rajasthan"
+  country     String   @default("India")
+  region      String // "North India" | "South India" | "West India" | "Himalayas" | "Islands"
+  description String
+  imageUrl    String
+  tours       Tour[]
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}
+
+enum TourStatus {
+  Published
+  Draft
+  Archived
+}
+
+model Tour {
+  id            String      @id @default(cuid())
+  slug          String      @unique
+  title         String
+  destination   Destination @relation(fields: [destinationId], references: [id], onDelete: Restrict)
+  destinationId String
+  location      String // human-friendly route, e.g. "Kochi, Munnar & Alleppey, Kerala"
+  category      String // Heritage | Adventure | Beach | Nature | Spiritual | Honeymoon | Family
+  difficulty    String // Easy | Moderate | Challenging
+  imageUrl      String
+  durationDays  Int
+  price         Int // per person, whole rupees (INR)
+  originalPrice Int? // shown struck-through when discounted
+  rating        Float       @default(0)
+  reviewCount   Int         @default(0)
+  maxGroupSize  Int
+  highlights    String[]
+  isFeatured    Boolean     @default(false)
+  status        TourStatus  @default(Draft)
+
+  // Details shown on the tour page
+  overview   String
+  startCity  String
+  endCity    String
+  bestTime   String
+  gallery    String[] // image URLs, first one is the main photo
+  itinerary  Json // [{ day, title, description, meals?, stay? }]
+  inclusions String[]
+  exclusions String[]
+
+  bookings  Booking[]
+  createdAt DateTime  @default(now())
+  updatedAt DateTime  @updatedAt
+
+  @@index([status])
+  @@index([destinationId])
+}
+
+// ---------- Bookings ----------
+
+enum BookingStatus {
+  Pending
+  Confirmed
+  Completed
+  Cancelled
+}
+
+enum PaymentStatus {
+  Unpaid
+  Paid
+  Refunded
+}
+
+model Booking {
+  id            String        @id @default(cuid())
+  reference     String        @unique // shown to customers, e.g. "YT-24061"
+  customerName  String
+  customerEmail String
+  customerPhone String
+  tour          Tour          @relation(fields: [tourId], references: [id], onDelete: Restrict)
+  tourId        String
+  travelDate    DateTime      @db.Date
+  travellers    Int
+  // Money is calculated on the server from the tour price, never taken from the browser.
+  pricePerPerson Int
+  subtotal      Int
+  gst           Int
+  totalAmount   Int
+  status        BookingStatus @default(Pending)
+  paymentStatus PaymentStatus @default(Unpaid)
+  notes         String?
+  createdAt     DateTime      @default(now())
+  updatedAt     DateTime      @updatedAt
+
+  @@index([status])
+  @@index([createdAt])
+  @@index([customerEmail])
+}

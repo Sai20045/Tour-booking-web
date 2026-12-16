@@ -1,0 +1,1389 @@
+[
+  {
+    "slug": "golden-triangle-delhi-agra-jaipur",
+    "title": "Golden Triangle: Delhi, Agra & Jaipur",
+    "location": "Delhi, Agra & Jaipur",
+    "category": "Heritage",
+    "imageUrl": "https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=800&q=80",
+    "durationDays": 6,
+    "price": 27999,
+    "originalPrice": 31999,
+    "rating": 4.8,
+    "reviewCount": 342,
+    "maxGroupSize": 16,
+    "difficulty": "Easy",
+    "highlights": [
+      "Taj Mahal at sunrise",
+      "Amber Fort",
+      "Old Delhi food walk",
+      "Fatehpur Sikri"
+    ],
+    "isFeatured": true,
+    "destinationSlug": "agra",
+    "overview": "India's most famous circuit in six unhurried days. Wander Old Delhi's spice lanes, watch the Taj Mahal turn gold at sunrise, and climb the ramparts of Amber Fort — with comfortable hotels and an expert guide throughout.",
+    "startCity": "New Delhi",
+    "endCity": "Jaipur",
+    "bestTime": "October to March",
+    "gallery": [
+      "https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1477587458883-47145ed94245?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1599661046289-e31897846e41?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1532664189809-02133fee698d?auto=format&fit=crop&w=1400&q=80"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrive in Delhi",
+        "description": "Airport pickup and check-in. Evening walk at India Gate followed by a welcome dinner.",
+        "meals": [
+          "Dinner"
+        ],
+        "stay": "New Delhi"
+      },
+      {
+        "day": 2,
+        "title": "Old & New Delhi",
+        "description": "Rickshaw ride through Chandni Chowk, Jama Masjid and a guided food walk. Afternoon at Humayun’s Tomb and Qutub Minar.",
+        "meals": [
+          "Breakfast"
+        ],
+        "stay": "New Delhi"
+      },
+      {
+        "day": 3,
+        "title": "Drive to Agra",
+        "description": "Expressway drive to Agra. Visit Agra Fort and watch sunset over the Taj from Mehtab Bagh.",
+        "meals": [
+          "Breakfast"
+        ],
+        "stay": "Agra"
+      },
+      {
+        "day": 4,
+        "title": "Taj Mahal sunrise & Fatehpur Sikri",
+        "description": "Early-morning Taj Mahal visit, then on to the abandoned Mughal city of Fatehpur Sikri before driving to Jaipur.",
+        "meals": [
+          "Breakfast"
+        ],
+        "stay": "Jaipur"
+      },
+      {
+        "day": 5,
+        "title": "The Pink City",
+        "description": "Amber Fort, Hawa Mahal, City Palace and Jantar Mantar, with free time in the Johari Bazaar.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "stay": "Jaipur"
+      },
+      {
+        "day": 6,
+        "title": "Departure",
+        "description": "Breakfast and transfer to Jaipur airport or railway station.",
+        "meals": [
+          "Breakfast"
+        ]
+      }
+    ],
+    "inclusions": [
+      "Hotel stays on twin-sharing basis",
+      "Daily breakfast",
+      "All transfers & sightseeing by private AC vehicle",
+      "English/Hindi-speaking local guide",
+      "Toll, parking & driver charges",
+      "24×7 on-trip support"
+    ],
+    "exclusions": [
+      "Flights or train tickets to the start city",
+      "Monument entry fees & camera charges",
+      "Lunch and dinner unless mentioned",
+      "Personal expenses, tips & laundry",
+      "Travel insurance"
+    ],
+    "status": "Published"
+  },
+  {
+    "slug": "kerala-backwaters-munnar",
+    "title": "Kerala Backwaters & Munnar Tea Trails",
+    "location": "Kochi, Munnar & Alleppey, Kerala",
+    "category": "Nature",
+    "imageUrl": "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=800&q=80",
+    "durationDays": 6,
+    "price": 32999,
+    "originalPrice": 38999,
+    "rating": 4.9,
+    "reviewCount": 214,
+    "maxGroupSize": 12,
+    "difficulty": "Easy",
+    "highlights": [
+      "Overnight houseboat",
+      "Tea estate walk",
+      "Kathakali show",
+      "Fort Kochi"
+    ],
+    "isFeatured": true,
+    "destinationSlug": "kerala",
+    "overview": "Tea-carpeted hills, spice gardens and a night drifting on the backwaters. This trip shows Kerala's green heart at a gentle pace — perfect for couples, families and first-timers to South India.",
+    "startCity": "Kochi",
+    "endCity": "Kochi",
+    "bestTime": "September to March",
+    "gallery": [
+      "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1593693397690-362cb9666fc2?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1506461883276-594a12b11cf3?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1590050752117-238cb0fb12b1?auto=format&fit=crop&w=1400&q=80"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrive in Kochi",
+        "description": "Pickup from Kochi airport. Evening stroll past the Chinese fishing nets and a Kathakali performance.",
+        "meals": [
+          "Dinner"
+        ],
+        "stay": "Fort Kochi"
+      },
+      {
+        "day": 2,
+        "title": "Drive to Munnar",
+        "description": "Scenic drive past waterfalls and spice plantations into the tea hills.",
+        "meals": [
+          "Breakfast"
+        ],
+        "stay": "Munnar"
+      },
+      {
+        "day": 3,
+        "title": "Tea estates & Eravikulam",
+        "description": "Guided tea-estate walk and factory visit, then Eravikulam National Park, home of the Nilgiri tahr.",
+        "meals": [
+          "Breakfast"
+        ],
+        "stay": "Munnar"
+      },
+      {
+        "day": 4,
+        "title": "Thekkady spice country",
+        "description": "Spice-garden tour and an optional bamboo-rafting trip on Periyar Lake.",
+        "meals": [
+          "Breakfast"
+        ],
+        "stay": "Thekkady"
+      },
+      {
+        "day": 5,
+        "title": "Alleppey houseboat",
+        "description": "Board a private houseboat and cruise the backwaters past villages and paddy fields. Kerala lunch and dinner on board.",
+        "meals": [
+          "Breakfast",
+          "Lunch",
+          "Dinner"
+        ],
+        "stay": "Houseboat"
+      },
+      {
+        "day": 6,
+        "title": "Departure",
+        "description": "Disembark after breakfast and transfer to Kochi airport.",
+        "meals": [
+          "Breakfast"
+        ]
+      }
+    ],
+    "inclusions": [
+      "Hotel stays on twin-sharing basis",
+      "Daily breakfast",
+      "All transfers & sightseeing by private AC vehicle",
+      "English/Hindi-speaking local guide",
+      "Toll, parking & driver charges",
+      "24×7 on-trip support"
+    ],
+    "exclusions": [
+      "Flights or train tickets to the start city",
+      "Monument entry fees & camera charges",
+      "Lunch and dinner unless mentioned",
+      "Personal expenses, tips & laundry",
+      "Travel insurance"
+    ],
+    "status": "Published"
+  },
+  {
+    "slug": "royal-rajasthan-forts-palaces",
+    "title": "Royal Rajasthan: Forts & Palaces",
+    "location": "Jaipur, Jodhpur & Udaipur, Rajasthan",
+    "category": "Heritage",
+    "imageUrl": "https://images.unsplash.com/photo-1599661046289-e31897846e41?auto=format&fit=crop&w=800&q=80",
+    "durationDays": 8,
+    "price": 45999,
+    "originalPrice": 52999,
+    "rating": 4.9,
+    "reviewCount": 187,
+    "maxGroupSize": 14,
+    "difficulty": "Easy",
+    "highlights": [
+      "Amber Fort",
+      "Mehrangarh Fort",
+      "Lake Pichola boat ride",
+      "Desert camp night"
+    ],
+    "isFeatured": true,
+    "destinationSlug": "jaipur",
+    "overview": "Eight days through the land of maharajas: the Pink City, the Blue City and the City of Lakes, plus a night under the stars in the Thar desert.",
+    "startCity": "Jaipur",
+    "endCity": "Udaipur",
+    "bestTime": "October to March",
+    "gallery": [
+      "https://images.unsplash.com/photo-1599661046289-e31897846e41?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1477587458883-47145ed94245?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1602643163983-ed0babc39797?auto=format&fit=crop&w=1400&q=80"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrive in Jaipur",
+        "description": "Check in to a heritage haveli. Evening at Nahargarh Fort for city views.",
+        "meals": [
+          "Dinner"
+        ],
+        "stay": "Jaipur"
+      },
+      {
+        "day": 2,
+        "title": "Jaipur forts & palaces",
+        "description": "Amber Fort, City Palace, Hawa Mahal and a block-printing workshop.",
+        "meals": [
+          "Breakfast"
+        ],
+        "stay": "Jaipur"
+      },
+      {
+        "day": 3,
+        "title": "To Pushkar",
+        "description": "Drive to holy Pushkar; sunset aarti at the lake ghats.",
+        "meals": [
+          "Breakfast"
+        ],
+        "stay": "Pushkar"
+      },
+      {
+        "day": 4,
+        "title": "Jodhpur, the Blue City",
+        "description": "Mehrangarh Fort, Jaswant Thada and the old blue lanes.",
+        "meals": [
+          "Breakfast"
+        ],
+        "stay": "Jodhpur"
+      },
+      {
+        "day": 5,
+        "title": "Thar desert camp",
+        "description": "Jeep safari to the dunes, camel ride at sunset and folk music by the campfire.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "stay": "Desert camp"
+      },
+      {
+        "day": 6,
+        "title": "Ranakpur to Udaipur",
+        "description": "Visit the marble Jain temples of Ranakpur en route to Udaipur.",
+        "meals": [
+          "Breakfast"
+        ],
+        "stay": "Udaipur"
+      },
+      {
+        "day": 7,
+        "title": "City of Lakes",
+        "description": "City Palace, Saheliyon ki Bari and a sunset boat ride on Lake Pichola.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "stay": "Udaipur"
+      },
+      {
+        "day": 8,
+        "title": "Departure",
+        "description": "Transfer to Udaipur airport.",
+        "meals": [
+          "Breakfast"
+        ]
+      }
+    ],
+    "inclusions": [
+      "Hotel stays on twin-sharing basis",
+      "Daily breakfast",
+      "All transfers & sightseeing by private AC vehicle",
+      "English/Hindi-speaking local guide",
+      "Toll, parking & driver charges",
+      "24×7 on-trip support"
+    ],
+    "exclusions": [
+      "Flights or train tickets to the start city",
+      "Monument entry fees & camera charges",
+      "Lunch and dinner unless mentioned",
+      "Personal expenses, tips & laundry",
+      "Travel insurance"
+    ],
+    "status": "Published"
+  },
+  {
+    "slug": "leh-ladakh-bike-expedition",
+    "title": "Leh–Ladakh Bike Expedition",
+    "location": "Leh, Nubra & Pangong, Ladakh",
+    "category": "Adventure",
+    "imageUrl": "https://images.unsplash.com/photo-1581793745862-99fde7fa73d2?auto=format&fit=crop&w=800&q=80",
+    "durationDays": 9,
+    "price": 38500,
+    "rating": 4.8,
+    "reviewCount": 126,
+    "maxGroupSize": 10,
+    "difficulty": "Challenging",
+    "highlights": [
+      "Khardung La pass",
+      "Pangong Lake camp",
+      "Nubra sand dunes",
+      "Thiksey Monastery"
+    ],
+    "isFeatured": true,
+    "destinationSlug": "ladakh",
+    "overview": "Ride some of the world's highest motorable roads on a Royal Enfield, with a backup vehicle, mechanic and acclimatisation days built in. Challenging, unforgettable and fully supported.",
+    "startCity": "Leh",
+    "endCity": "Leh",
+    "bestTime": "June to September",
+    "gallery": [
+      "https://images.unsplash.com/photo-1581793745862-99fde7fa73d2?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1605649487212-47bdab064df7?auto=format&fit=crop&w=1400&q=80"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrive in Leh",
+        "description": "Airport pickup. Complete rest to acclimatise at 3,500 m.",
+        "meals": [
+          "Dinner"
+        ],
+        "stay": "Leh"
+      },
+      {
+        "day": 2,
+        "title": "Acclimatisation & bike check",
+        "description": "Short walk to Shanti Stupa, then collect bikes and take a test ride.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "stay": "Leh"
+      },
+      {
+        "day": 3,
+        "title": "Monasteries ride",
+        "description": "Ride to Thiksey and Hemis monasteries along the Indus.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "stay": "Leh"
+      },
+      {
+        "day": 4,
+        "title": "Khardung La to Nubra",
+        "description": "Cross Khardung La (5,359 m) to the sand dunes of Nubra Valley.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "stay": "Nubra camp"
+      },
+      {
+        "day": 5,
+        "title": "Nubra to Pangong",
+        "description": "Off-road route via Shyok to the blue waters of Pangong Lake.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "stay": "Pangong camp"
+      },
+      {
+        "day": 6,
+        "title": "Pangong to Leh",
+        "description": "Sunrise at the lake, then ride back over Chang La.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "stay": "Leh"
+      },
+      {
+        "day": 7,
+        "title": "Tso Moriri excursion",
+        "description": "Long ride to the remote high-altitude lake of Tso Moriri.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "stay": "Tso Moriri camp"
+      },
+      {
+        "day": 8,
+        "title": "Return to Leh",
+        "description": "Ride back to Leh; farewell dinner with the crew.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "stay": "Leh"
+      },
+      {
+        "day": 9,
+        "title": "Departure",
+        "description": "Hand back the bikes and transfer to Leh airport.",
+        "meals": [
+          "Breakfast"
+        ]
+      }
+    ],
+    "inclusions": [
+      "Royal Enfield 350cc with fuel",
+      "Backup vehicle & on-road mechanic",
+      "Camps and guesthouses on twin-sharing basis",
+      "Breakfast and dinner daily",
+      "Inner Line permits",
+      "Experienced ride captain",
+      "Oxygen cylinder & first-aid kit"
+    ],
+    "exclusions": [
+      "Flights to and from Leh",
+      "Riding gear (helmet & jacket available on rent)",
+      "Damage to motorcycle",
+      "Lunch and personal expenses",
+      "Travel insurance (strongly recommended)"
+    ],
+    "status": "Published"
+  },
+  {
+    "slug": "kashmir-paradise",
+    "title": "Kashmir Paradise: Srinagar, Gulmarg & Pahalgam",
+    "location": "Srinagar, Gulmarg & Pahalgam, J&K",
+    "category": "Honeymoon",
+    "imageUrl": "https://images.unsplash.com/photo-1566837497312-7be7830ae9b1?auto=format&fit=crop&w=800&q=80",
+    "durationDays": 6,
+    "price": 34999,
+    "rating": 4.9,
+    "reviewCount": 201,
+    "maxGroupSize": 12,
+    "difficulty": "Easy",
+    "highlights": [
+      "Dal Lake shikara ride",
+      "Gulmarg gondola",
+      "Tulip garden",
+      "Houseboat stay"
+    ],
+    "isFeatured": true,
+    "destinationSlug": "kashmir",
+    "overview": "Shikara rides on Dal Lake, a night on a carved-wood houseboat, the Gulmarg gondola and the pine valleys of Pahalgam — Kashmir at its most romantic.",
+    "startCity": "Srinagar",
+    "endCity": "Srinagar",
+    "bestTime": "March to October",
+    "gallery": [
+      "https://images.unsplash.com/photo-1566837497312-7be7830ae9b1?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1595815771614-ade9d652a65d?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1598091383021-15ddea10925d?auto=format&fit=crop&w=1400&q=80"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrive in Srinagar",
+        "description": "Check in to a deluxe houseboat; sunset shikara ride on Dal Lake.",
+        "meals": [
+          "Dinner"
+        ],
+        "stay": "Houseboat"
+      },
+      {
+        "day": 2,
+        "title": "Mughal gardens",
+        "description": "Nishat Bagh, Shalimar Bagh and the Tulip Garden (in season).",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "stay": "Srinagar"
+      },
+      {
+        "day": 3,
+        "title": "Gulmarg",
+        "description": "Day trip to Gulmarg and the Gondola ride to Kongdoori.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "stay": "Srinagar"
+      },
+      {
+        "day": 4,
+        "title": "Pahalgam",
+        "description": "Drive through saffron fields to Pahalgam in the Lidder valley.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "stay": "Pahalgam"
+      },
+      {
+        "day": 5,
+        "title": "Betaab & Aru valleys",
+        "description": "Explore the meadows of Betaab Valley and Aru, then return to Srinagar.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "stay": "Srinagar"
+      },
+      {
+        "day": 6,
+        "title": "Departure",
+        "description": "Transfer to Srinagar airport.",
+        "meals": [
+          "Breakfast"
+        ]
+      }
+    ],
+    "inclusions": [
+      "Hotel stays on twin-sharing basis",
+      "Daily breakfast",
+      "All transfers & sightseeing by private AC vehicle",
+      "English/Hindi-speaking local guide",
+      "Toll, parking & driver charges",
+      "24×7 on-trip support"
+    ],
+    "exclusions": [
+      "Flights or train tickets to the start city",
+      "Monument entry fees & camera charges",
+      "Lunch and dinner unless mentioned",
+      "Personal expenses, tips & laundry",
+      "Travel insurance"
+    ],
+    "status": "Published"
+  },
+  {
+    "slug": "andaman-island-hopper",
+    "title": "Andaman Island Hopper: Port Blair & Havelock",
+    "location": "Port Blair & Havelock, Andaman",
+    "category": "Beach",
+    "imageUrl": "https://images.unsplash.com/photo-1589979481223-deb893043163?auto=format&fit=crop&w=800&q=80",
+    "durationDays": 6,
+    "price": 42999,
+    "originalPrice": 48999,
+    "rating": 4.8,
+    "reviewCount": 119,
+    "maxGroupSize": 12,
+    "difficulty": "Easy",
+    "highlights": [
+      "Radhanagar Beach",
+      "Snorkelling at Elephant Beach",
+      "Cellular Jail light show"
+    ],
+    "isFeatured": true,
+    "destinationSlug": "andaman",
+    "overview": "White sand, turquoise water and some of India's best snorkelling. Hop between Port Blair, Havelock and Neil Island by fast ferry, with beach time built into every day.",
+    "startCity": "Port Blair",
+    "endCity": "Port Blair",
+    "bestTime": "October to May",
+    "gallery": [
+      "https://images.unsplash.com/photo-1589979481223-deb893043163?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1586500036706-41963de24d8b?auto=format&fit=crop&w=1400&q=80"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrive in Port Blair",
+        "description": "Visit Corbyn’s Cove and the Cellular Jail light-and-sound show.",
+        "meals": [
+          "Dinner"
+        ],
+        "stay": "Port Blair"
+      },
+      {
+        "day": 2,
+        "title": "Ferry to Havelock",
+        "description": "Fast ferry to Havelock; afternoon at Radhanagar Beach, one of Asia’s best.",
+        "meals": [
+          "Breakfast"
+        ],
+        "stay": "Havelock"
+      },
+      {
+        "day": 3,
+        "title": "Elephant Beach snorkelling",
+        "description": "Boat to Elephant Beach for guided snorkelling over coral reefs.",
+        "meals": [
+          "Breakfast"
+        ],
+        "stay": "Havelock"
+      },
+      {
+        "day": 4,
+        "title": "Neil Island",
+        "description": "Ferry to Neil Island: Natural Bridge and Bharatpur Beach.",
+        "meals": [
+          "Breakfast"
+        ],
+        "stay": "Neil Island"
+      },
+      {
+        "day": 5,
+        "title": "Back to Port Blair",
+        "description": "Sunrise at Laxmanpur Beach, then ferry back to Port Blair.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "stay": "Port Blair"
+      },
+      {
+        "day": 6,
+        "title": "Departure",
+        "description": "Transfer to Port Blair airport.",
+        "meals": [
+          "Breakfast"
+        ]
+      }
+    ],
+    "inclusions": [
+      "Hotel stays on twin-sharing basis",
+      "Daily breakfast",
+      "All transfers & sightseeing by private AC vehicle",
+      "English/Hindi-speaking local guide",
+      "Toll, parking & driver charges",
+      "24×7 on-trip support"
+    ],
+    "exclusions": [
+      "Flights or train tickets to the start city",
+      "Monument entry fees & camera charges",
+      "Lunch and dinner unless mentioned",
+      "Personal expenses, tips & laundry",
+      "Travel insurance"
+    ],
+    "status": "Published"
+  },
+  {
+    "slug": "goa-beach-heritage-getaway",
+    "title": "Goa Beach & Heritage Getaway",
+    "location": "North & South Goa",
+    "category": "Beach",
+    "imageUrl": "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=800&q=80",
+    "durationDays": 4,
+    "price": 18999,
+    "originalPrice": 22499,
+    "rating": 4.6,
+    "reviewCount": 265,
+    "maxGroupSize": 20,
+    "difficulty": "Easy",
+    "highlights": [
+      "Old Goa churches",
+      "Fontainhas walk",
+      "Sunset river cruise",
+      "Spice plantation"
+    ],
+    "isFeatured": false,
+    "destinationSlug": "goa",
+    "overview": "Goa Beach & Heritage Getaway is a 4-day beach trip covering Old Goa churches, Fontainhas walk, Sunset river cruise, Spice plantation. Small groups, comfortable stays and a local guide make it easy to enjoy.",
+    "startCity": "North",
+    "endCity": "North",
+    "bestTime": "October to March",
+    "gallery": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=800&q=80"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrive in North",
+        "description": "Meet your guide in North, check in and settle in with a relaxed evening.",
+        "meals": [
+          "Dinner"
+        ],
+        "stay": "North"
+      },
+      {
+        "day": 2,
+        "title": "Old Goa churches",
+        "description": "A guided day centred on Old Goa churches, with free time to explore at your own pace.",
+        "meals": [
+          "Breakfast"
+        ],
+        "stay": "North"
+      },
+      {
+        "day": 3,
+        "title": "Fontainhas walk",
+        "description": "A guided day centred on Fontainhas walk, with free time to explore at your own pace.",
+        "meals": [
+          "Breakfast"
+        ],
+        "stay": "North"
+      },
+      {
+        "day": 4,
+        "title": "Departure",
+        "description": "After breakfast, transfer to your onward station or airport.",
+        "meals": [
+          "Breakfast"
+        ]
+      }
+    ],
+    "inclusions": [
+      "Hotel stays on twin-sharing basis",
+      "Daily breakfast",
+      "All transfers & sightseeing by private AC vehicle",
+      "English/Hindi-speaking local guide",
+      "Toll, parking & driver charges",
+      "24×7 on-trip support"
+    ],
+    "exclusions": [
+      "Flights or train tickets to the start city",
+      "Monument entry fees & camera charges",
+      "Lunch and dinner unless mentioned",
+      "Personal expenses, tips & laundry",
+      "Travel insurance"
+    ],
+    "status": "Published"
+  },
+  {
+    "slug": "varanasi-ganga-experience",
+    "title": "Varanasi Spiritual Ganga Experience",
+    "location": "Varanasi & Sarnath, Uttar Pradesh",
+    "category": "Spiritual",
+    "imageUrl": "https://images.unsplash.com/photo-1627894483216-2138af692e32?auto=format&fit=crop&w=800&q=80",
+    "durationDays": 3,
+    "price": 12999,
+    "rating": 4.8,
+    "reviewCount": 143,
+    "maxGroupSize": 15,
+    "difficulty": "Easy",
+    "highlights": [
+      "Ganga aarti at Dashashwamedh",
+      "Sunrise boat ride",
+      "Sarnath stupa"
+    ],
+    "isFeatured": false,
+    "destinationSlug": "varanasi",
+    "overview": "Varanasi Spiritual Ganga Experience is a 3-day spiritual trip covering Ganga aarti at Dashashwamedh, Sunrise boat ride, Sarnath stupa. Small groups, comfortable stays and a local guide make it easy to enjoy.",
+    "startCity": "Varanasi",
+    "endCity": "Varanasi",
+    "bestTime": "October to March",
+    "gallery": [
+      "https://images.unsplash.com/photo-1627894483216-2138af692e32?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1561359313-0639aad49ca6?auto=format&fit=crop&w=800&q=80"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrive in Varanasi",
+        "description": "Meet your guide in Varanasi, check in and settle in with a relaxed evening.",
+        "meals": [
+          "Dinner"
+        ],
+        "stay": "Varanasi"
+      },
+      {
+        "day": 2,
+        "title": "Ganga aarti at Dashashwamedh",
+        "description": "A guided day centred on Ganga aarti at Dashashwamedh, with free time to explore at your own pace.",
+        "meals": [
+          "Breakfast"
+        ],
+        "stay": "Varanasi"
+      },
+      {
+        "day": 3,
+        "title": "Departure",
+        "description": "After breakfast, transfer to your onward station or airport.",
+        "meals": [
+          "Breakfast"
+        ]
+      }
+    ],
+    "inclusions": [
+      "Hotel stays on twin-sharing basis",
+      "Daily breakfast",
+      "All transfers & sightseeing by private AC vehicle",
+      "English/Hindi-speaking local guide",
+      "Toll, parking & driver charges",
+      "24×7 on-trip support"
+    ],
+    "exclusions": [
+      "Flights or train tickets to the start city",
+      "Monument entry fees & camera charges",
+      "Lunch and dinner unless mentioned",
+      "Personal expenses, tips & laundry",
+      "Travel insurance"
+    ],
+    "status": "Published"
+  },
+  {
+    "slug": "manali-snow-solang-adventure",
+    "title": "Manali Snow & Solang Valley Adventure",
+    "location": "Manali & Solang Valley, Himachal",
+    "category": "Adventure",
+    "imageUrl": "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=800&q=80",
+    "durationDays": 5,
+    "price": 19999,
+    "rating": 4.7,
+    "reviewCount": 176,
+    "maxGroupSize": 14,
+    "difficulty": "Moderate",
+    "highlights": [
+      "Snow trek",
+      "Paragliding at Solang",
+      "Hadimba Temple",
+      "Old Manali cafés"
+    ],
+    "isFeatured": false,
+    "destinationSlug": "manali-shimla",
+    "overview": "Manali Snow & Solang Valley Adventure is a 5-day adventure trip covering Snow trek, Paragliding at Solang, Hadimba Temple, Old Manali cafés. Small groups, comfortable stays and a local guide make it easy to enjoy.",
+    "startCity": "Manali",
+    "endCity": "Manali",
+    "bestTime": "October to March",
+    "gallery": [
+      "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1609920658906-8223bd289001?auto=format&fit=crop&w=800&q=80"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrive in Manali",
+        "description": "Meet your guide in Manali, check in and settle in with a relaxed evening.",
+        "meals": [
+          "Dinner"
+        ],
+        "stay": "Manali"
+      },
+      {
+        "day": 2,
+        "title": "Snow trek",
+        "description": "A guided day centred on Snow trek, with free time to explore at your own pace.",
+        "meals": [
+          "Breakfast"
+        ],
+        "stay": "Manali"
+      },
+      {
+        "day": 3,
+        "title": "Paragliding at Solang",
+        "description": "A guided day centred on Paragliding at Solang, with free time to explore at your own pace.",
+        "meals": [
+          "Breakfast"
+        ],
+        "stay": "Manali"
+      },
+      {
+        "day": 4,
+        "title": "Hadimba Temple",
+        "description": "A guided day centred on Hadimba Temple, with free time to explore at your own pace.",
+        "meals": [
+          "Breakfast"
+        ],
+        "stay": "Manali"
+      },
+      {
+        "day": 5,
+        "title": "Departure",
+        "description": "After breakfast, transfer to your onward station or airport.",
+        "meals": [
+          "Breakfast"
+        ]
+      }
+    ],
+    "inclusions": [
+      "Hotel stays on twin-sharing basis",
+      "Daily breakfast",
+      "All transfers & sightseeing by private AC vehicle",
+      "English/Hindi-speaking local guide",
+      "Toll, parking & driver charges",
+      "24×7 on-trip support"
+    ],
+    "exclusions": [
+      "Flights or train tickets to the start city",
+      "Monument entry fees & camera charges",
+      "Lunch and dinner unless mentioned",
+      "Personal expenses, tips & laundry",
+      "Travel insurance"
+    ],
+    "status": "Published"
+  },
+  {
+    "slug": "shimla-manali-family-holiday",
+    "title": "Shimla–Manali Family Holiday",
+    "location": "Shimla, Kullu & Manali, Himachal",
+    "category": "Family",
+    "imageUrl": "https://images.unsplash.com/photo-1597074866923-dc0589150358?auto=format&fit=crop&w=800&q=80",
+    "durationDays": 7,
+    "price": 28499,
+    "rating": 4.6,
+    "reviewCount": 132,
+    "maxGroupSize": 18,
+    "difficulty": "Easy",
+    "highlights": [
+      "Mall Road Shimla",
+      "Toy train ride",
+      "Kullu river rafting",
+      "Rohtang Pass"
+    ],
+    "isFeatured": false,
+    "destinationSlug": "manali-shimla",
+    "overview": "Shimla–Manali Family Holiday is a 7-day family trip covering Mall Road Shimla, Toy train ride, Kullu river rafting, Rohtang Pass. Small groups, comfortable stays and a local guide make it easy to enjoy.",
+    "startCity": "Shimla",
+    "endCity": "Shimla",
+    "bestTime": "October to March",
+    "gallery": [
+      "https://images.unsplash.com/photo-1597074866923-dc0589150358?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1609920658906-8223bd289001?auto=format&fit=crop&w=800&q=80"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrive in Shimla",
+        "description": "Meet your guide in Shimla, check in and settle in with a relaxed evening.",
+        "meals": [
+          "Dinner"
+        ],
+        "stay": "Shimla"
+      },
+      {
+        "day": 2,
+        "title": "Mall Road Shimla",
+        "description": "A guided day centred on Mall Road Shimla, with free time to explore at your own pace.",
+        "meals": [
+          "Breakfast"
+        ],
+        "stay": "Shimla"
+      },
+      {
+        "day": 3,
+        "title": "Toy train ride",
+        "description": "A guided day centred on Toy train ride, with free time to explore at your own pace.",
+        "meals": [
+          "Breakfast"
+        ],
+        "stay": "Shimla"
+      },
+      {
+        "day": 4,
+        "title": "Kullu river rafting",
+        "description": "A guided day centred on Kullu river rafting, with free time to explore at your own pace.",
+        "meals": [
+          "Breakfast"
+        ],
+        "stay": "Shimla"
+      },
+      {
+        "day": 5,
+        "title": "Rohtang Pass",
+        "description": "A guided day centred on Rohtang Pass, with free time to explore at your own pace.",
+        "meals": [
+          "Breakfast"
+        ],
+        "stay": "Shimla"
+      },
+      {
+        "day": 6,
+        "title": "Mall Road Shimla",
+        "description": "A guided day centred on Mall Road Shimla, with free time to explore at your own pace.",
+        "meals": [
+          "Breakfast"
+        ],
+        "stay": "Shimla"
+      },
+      {
+        "day": 7,
+        "title": "Departure",
+        "description": "After breakfast, transfer to your onward station or airport.",
+        "meals": [
+          "Breakfast"
+        ]
+      }
+    ],
+    "inclusions": [
+      "Hotel stays on twin-sharing basis",
+      "Daily breakfast",
+      "All transfers & sightseeing by private AC vehicle",
+      "English/Hindi-speaking local guide",
+      "Toll, parking & driver charges",
+      "24×7 on-trip support"
+    ],
+    "exclusions": [
+      "Flights or train tickets to the start city",
+      "Monument entry fees & camera charges",
+      "Lunch and dinner unless mentioned",
+      "Personal expenses, tips & laundry",
+      "Travel insurance"
+    ],
+    "status": "Published"
+  },
+  {
+    "slug": "taj-mahal-sunrise-weekend",
+    "title": "Taj Mahal Sunrise Weekend",
+    "location": "Agra, Uttar Pradesh",
+    "category": "Heritage",
+    "imageUrl": "https://images.unsplash.com/photo-1532664189809-02133fee698d?auto=format&fit=crop&w=800&q=80",
+    "durationDays": 2,
+    "price": 8999,
+    "rating": 4.6,
+    "reviewCount": 156,
+    "maxGroupSize": 20,
+    "difficulty": "Easy",
+    "highlights": [
+      "Taj Mahal at sunrise",
+      "Agra Fort",
+      "Mehtab Bagh sunset"
+    ],
+    "isFeatured": false,
+    "destinationSlug": "agra",
+    "overview": "Taj Mahal Sunrise Weekend is a 2-day heritage trip covering Taj Mahal at sunrise, Agra Fort, Mehtab Bagh sunset. Small groups, comfortable stays and a local guide make it easy to enjoy.",
+    "startCity": "Agra",
+    "endCity": "Agra",
+    "bestTime": "October to March",
+    "gallery": [
+      "https://images.unsplash.com/photo-1532664189809-02133fee698d?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&w=800&q=80"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival & Taj Mahal at sunrise",
+        "description": "Meet your guide in Agra, check in and settle in, then head out for Taj Mahal at sunrise.",
+        "meals": [
+          "Dinner"
+        ],
+        "stay": "Agra"
+      },
+      {
+        "day": 2,
+        "title": "Agra Fort & departure",
+        "description": "After breakfast and a final visit to Agra Fort, transfer to your onward station or airport.",
+        "meals": [
+          "Breakfast"
+        ]
+      }
+    ],
+    "inclusions": [
+      "Hotel stays on twin-sharing basis",
+      "Daily breakfast",
+      "All transfers & sightseeing by private AC vehicle",
+      "English/Hindi-speaking local guide",
+      "Toll, parking & driver charges",
+      "24×7 on-trip support"
+    ],
+    "exclusions": [
+      "Flights or train tickets to the start city",
+      "Monument entry fees & camera charges",
+      "Lunch and dinner unless mentioned",
+      "Personal expenses, tips & laundry",
+      "Travel insurance"
+    ],
+    "status": "Published"
+  },
+  {
+    "slug": "alleppey-houseboat-escape",
+    "title": "Alleppey Houseboat Escape",
+    "location": "Alleppey & Kumarakom, Kerala",
+    "category": "Honeymoon",
+    "imageUrl": "https://images.unsplash.com/photo-1506461883276-594a12b11cf3?auto=format&fit=crop&w=800&q=80",
+    "durationDays": 3,
+    "price": 14499,
+    "rating": 4.7,
+    "reviewCount": 98,
+    "maxGroupSize": 8,
+    "difficulty": "Easy",
+    "highlights": [
+      "Private houseboat",
+      "Village canoe ride",
+      "Ayurvedic massage"
+    ],
+    "isFeatured": false,
+    "destinationSlug": "kerala",
+    "overview": "Alleppey Houseboat Escape is a 3-day honeymoon trip covering Private houseboat, Village canoe ride, Ayurvedic massage. Small groups, comfortable stays and a local guide make it easy to enjoy.",
+    "startCity": "Alleppey",
+    "endCity": "Alleppey",
+    "bestTime": "October to March",
+    "gallery": [
+      "https://images.unsplash.com/photo-1506461883276-594a12b11cf3?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1593693397690-362cb9666fc2?auto=format&fit=crop&w=800&q=80"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrive in Alleppey",
+        "description": "Meet your guide in Alleppey, check in and settle in with a relaxed evening.",
+        "meals": [
+          "Dinner"
+        ],
+        "stay": "Alleppey"
+      },
+      {
+        "day": 2,
+        "title": "Private houseboat",
+        "description": "A guided day centred on Private houseboat, with free time to explore at your own pace.",
+        "meals": [
+          "Breakfast"
+        ],
+        "stay": "Alleppey"
+      },
+      {
+        "day": 3,
+        "title": "Departure",
+        "description": "After breakfast, transfer to your onward station or airport.",
+        "meals": [
+          "Breakfast"
+        ]
+      }
+    ],
+    "inclusions": [
+      "Hotel stays on twin-sharing basis",
+      "Daily breakfast",
+      "All transfers & sightseeing by private AC vehicle",
+      "English/Hindi-speaking local guide",
+      "Toll, parking & driver charges",
+      "24×7 on-trip support"
+    ],
+    "exclusions": [
+      "Flights or train tickets to the start city",
+      "Monument entry fees & camera charges",
+      "Lunch and dinner unless mentioned",
+      "Personal expenses, tips & laundry",
+      "Travel insurance"
+    ],
+    "status": "Published"
+  },
+  {
+    "slug": "golden-temple-wagah-border",
+    "title": "Golden Temple & Wagah Border Tour",
+    "location": "Amritsar, Punjab",
+    "category": "Spiritual",
+    "imageUrl": "https://images.unsplash.com/photo-1623059508779-2542c6e83753?auto=format&fit=crop&w=800&q=80",
+    "durationDays": 2,
+    "price": 7999,
+    "rating": 4.8,
+    "reviewCount": 167,
+    "maxGroupSize": 20,
+    "difficulty": "Easy",
+    "highlights": [
+      "Golden Temple at night",
+      "Langar seva",
+      "Wagah Border ceremony"
+    ],
+    "isFeatured": false,
+    "destinationSlug": "amritsar",
+    "overview": "Golden Temple & Wagah Border Tour is a 2-day spiritual trip covering Golden Temple at night, Langar seva, Wagah Border ceremony. Small groups, comfortable stays and a local guide make it easy to enjoy.",
+    "startCity": "Amritsar",
+    "endCity": "Amritsar",
+    "bestTime": "October to March",
+    "gallery": [
+      "https://images.unsplash.com/photo-1623059508779-2542c6e83753?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1514222134-b57cbb8ce073?auto=format&fit=crop&w=800&q=80"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival & Golden Temple at night",
+        "description": "Meet your guide in Amritsar, check in and settle in, then head out for Golden Temple at night.",
+        "meals": [
+          "Dinner"
+        ],
+        "stay": "Amritsar"
+      },
+      {
+        "day": 2,
+        "title": "Langar seva & departure",
+        "description": "After breakfast and a final visit to Langar seva, transfer to your onward station or airport.",
+        "meals": [
+          "Breakfast"
+        ]
+      }
+    ],
+    "inclusions": [
+      "Hotel stays on twin-sharing basis",
+      "Daily breakfast",
+      "All transfers & sightseeing by private AC vehicle",
+      "English/Hindi-speaking local guide",
+      "Toll, parking & driver charges",
+      "24×7 on-trip support"
+    ],
+    "exclusions": [
+      "Flights or train tickets to the start city",
+      "Monument entry fees & camera charges",
+      "Lunch and dinner unless mentioned",
+      "Personal expenses, tips & laundry",
+      "Travel insurance"
+    ],
+    "status": "Published"
+  },
+  {
+    "slug": "hampi-ruins-heritage-trail",
+    "title": "Hampi Ruins & Heritage Trail",
+    "location": "Hampi, Karnataka",
+    "category": "Heritage",
+    "imageUrl": "https://images.unsplash.com/photo-1620766182966-c6eb5ed2b788?auto=format&fit=crop&w=800&q=80",
+    "durationDays": 3,
+    "price": 11499,
+    "rating": 4.7,
+    "reviewCount": 84,
+    "maxGroupSize": 12,
+    "difficulty": "Moderate",
+    "highlights": [
+      "Virupaksha Temple",
+      "Stone Chariot",
+      "Coracle ride",
+      "Matanga Hill sunrise"
+    ],
+    "isFeatured": false,
+    "destinationSlug": "hampi",
+    "overview": "Hampi Ruins & Heritage Trail is a 3-day heritage trip covering Virupaksha Temple, Stone Chariot, Coracle ride, Matanga Hill sunrise. Small groups, comfortable stays and a local guide make it easy to enjoy.",
+    "startCity": "Hampi",
+    "endCity": "Hampi",
+    "bestTime": "October to March",
+    "gallery": [
+      "https://images.unsplash.com/photo-1620766182966-c6eb5ed2b788?auto=format&fit=crop&w=800&q=80"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrive in Hampi",
+        "description": "Meet your guide in Hampi, check in and settle in with a relaxed evening.",
+        "meals": [
+          "Dinner"
+        ],
+        "stay": "Hampi"
+      },
+      {
+        "day": 2,
+        "title": "Virupaksha Temple",
+        "description": "A guided day centred on Virupaksha Temple, with free time to explore at your own pace.",
+        "meals": [
+          "Breakfast"
+        ],
+        "stay": "Hampi"
+      },
+      {
+        "day": 3,
+        "title": "Departure",
+        "description": "After breakfast, transfer to your onward station or airport.",
+        "meals": [
+          "Breakfast"
+        ]
+      }
+    ],
+    "inclusions": [
+      "Hotel stays on twin-sharing basis",
+      "Daily breakfast",
+      "All transfers & sightseeing by private AC vehicle",
+      "English/Hindi-speaking local guide",
+      "Toll, parking & driver charges",
+      "24×7 on-trip support"
+    ],
+    "exclusions": [
+      "Flights or train tickets to the start city",
+      "Monument entry fees & camera charges",
+      "Lunch and dinner unless mentioned",
+      "Personal expenses, tips & laundry",
+      "Travel insurance"
+    ],
+    "status": "Published"
+  },
+  {
+    "slug": "mysuru-palace-coorg-coffee",
+    "title": "Mysuru Palace & Coorg Coffee Trail",
+    "location": "Mysuru & Coorg, Karnataka",
+    "category": "Family",
+    "imageUrl": "https://images.unsplash.com/photo-1590766940554-634a7ed41450?auto=format&fit=crop&w=800&q=80",
+    "durationDays": 5,
+    "price": 21999,
+    "rating": 4.6,
+    "reviewCount": 92,
+    "maxGroupSize": 16,
+    "difficulty": "Easy",
+    "highlights": [
+      "Mysuru Palace illuminated",
+      "Coffee estate stay",
+      "Abbey Falls",
+      "Dubare elephant camp"
+    ],
+    "isFeatured": false,
+    "destinationSlug": "mysuru",
+    "overview": "Mysuru Palace & Coorg Coffee Trail is a 5-day family trip covering Mysuru Palace illuminated, Coffee estate stay, Abbey Falls, Dubare elephant camp. Small groups, comfortable stays and a local guide make it easy to enjoy.",
+    "startCity": "Mysuru",
+    "endCity": "Mysuru",
+    "bestTime": "October to March",
+    "gallery": [
+      "https://images.unsplash.com/photo-1590766940554-634a7ed41450?auto=format&fit=crop&w=800&q=80"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrive in Mysuru",
+        "description": "Meet your guide in Mysuru, check in and settle in with a relaxed evening.",
+        "meals": [
+          "Dinner"
+        ],
+        "stay": "Mysuru"
+      },
+      {
+        "day": 2,
+        "title": "Mysuru Palace illuminated",
+        "description": "A guided day centred on Mysuru Palace illuminated, with free time to explore at your own pace.",
+        "meals": [
+          "Breakfast"
+        ],
+        "stay": "Mysuru"
+      },
+      {
+        "day": 3,
+        "title": "Coffee estate stay",
+        "description": "A guided day centred on Coffee estate stay, with free time to explore at your own pace.",
+        "meals": [
+          "Breakfast"
+        ],
+        "stay": "Mysuru"
+      },
+      {
+        "day": 4,
+        "title": "Abbey Falls",
+        "description": "A guided day centred on Abbey Falls, with free time to explore at your own pace.",
+        "meals": [
+          "Breakfast"
+        ],
+        "stay": "Mysuru"
+      },
+      {
+        "day": 5,
+        "title": "Departure",
+        "description": "After breakfast, transfer to your onward station or airport.",
+        "meals": [
+          "Breakfast"
+        ]
+      }
+    ],
+    "inclusions": [
+      "Hotel stays on twin-sharing basis",
+      "Daily breakfast",
+      "All transfers & sightseeing by private AC vehicle",
+      "English/Hindi-speaking local guide",
+      "Toll, parking & driver charges",
+      "24×7 on-trip support"
+    ],
+    "exclusions": [
+      "Flights or train tickets to the start city",
+      "Monument entry fees & camera charges",
+      "Lunch and dinner unless mentioned",
+      "Personal expenses, tips & laundry",
+      "Travel insurance"
+    ],
+    "status": "Published"
+  }
+]
